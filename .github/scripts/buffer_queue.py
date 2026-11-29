@@ -28,10 +28,52 @@ def build_input(e, channel):
     elif e.get("type") == "reel":
         inp["assets"] = [{"video": {"url": e["media"][0], "metadata": {"thumbnailOffset": 500}}}]
         inp["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True}}
+        if e.get("trial"):
+            add_trial(inp["metadata"]["instagram"], e["id"])
     else:
         inp["assets"] = [{"image": {"url": u}} for u in e["media"]]
         inp["metadata"] = {"instagram": {"type": "post", "shouldShareToFeed": True}}
     return inp
+
+
+_TRIAL = {}
+
+
+def _input_fields(name):
+    q = """query($n: String!) { __type(name: $n) { inputFields { name type { name kind ofType { name kind } } } } }"""
+    t = gql(q, {"n": name})["__type"] or {}
+    return t.get("inputFields") or []
+
+
+def _tname(t):
+    return t.get("name") or (t.get("ofType") or {}).get("name")
+
+
+def add_trial(ig, pid):
+    """Probe-Reel (Instagram «trial reel»): nur setzen, wenn die Buffer-Schnittstelle ein passendes Feld kennt."""
+    if "field" not in _TRIAL:
+        _TRIAL["field"] = None
+        try:
+            meta = next((_tname(f["type"]) for f in _input_fields("CreatePostInput") if f["name"] == "metadata"), None)
+            igt = next((_tname(f["type"]) for f in _input_fields(meta) if f["name"] == "instagram"), None) if meta else None
+            for f in (_input_fields(igt) if igt else []):
+                if "trial" in f["name"].lower():
+                    _TRIAL["field"], _TRIAL["type"] = f["name"], _tname(f["type"])
+        except Exception as err:  # Abfrage darf das Einplanen nie verhindern
+            print("Probe-Reel-Prüfung fehlgeschlagen:", err)
+        print("Buffer-Feld für Probe-Reels:", _TRIAL["field"] or "keins (wird als normales Reel eingeplant)")
+    f = _TRIAL["field"]
+    if not f:
+        return
+    if (_TRIAL.get("type") or "").lower() == "boolean":
+        ig[f] = True
+    else:
+        sub = [x["name"] for x in _input_fields(_TRIAL["type"])] if _TRIAL.get("type") else []
+        if "graduationStrategy" in sub:
+            ig[f] = {"graduationStrategy": "SS_PERFORMANCE"}
+        else:
+            ig[f] = True
+    print(f"Probe-Reel: {pid} -> {f}={ig[f]}")
 
 
 def gql(query, variables=None):

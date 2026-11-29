@@ -176,6 +176,43 @@
    "tiktok": {
     "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
    }
+  },
+  {
+   "datum": "2026-11-29",
+   "woche": 8,
+   "instagram": {
+    "follower": 6,
+    "beitraege": 89,
+    "vorwoche_follower": 3,
+    "veraenderung": "+3 (erstes Wachstum seit Wochen)",
+    "beste": [
+     {
+      "thema": "Klartext Nr. 1 – 5 Sätze zum Nein sagen",
+      "format": "Karussell",
+      "likes": 2,
+      "kommentare": 0,
+      "link": "https://www.instagram.com/p/DgF6nCAFAAX/"
+     },
+     {
+      "thema": "Serie Tag 10",
+      "format": "Reel",
+      "likes": 2,
+      "kommentare": 0,
+      "link": "https://www.instagram.com/reel/DgHz6AazbI1/"
+     }
+    ],
+    "woche_23_29_11": "14 Beiträge: zusammen 7 Likes, 0 Kommentare, +3 Follower.",
+    "insights": "Reichweite, Weiterleitungen, Speicherungen, Wiedergabedauer: NICHT abrufbar – Schnittstelle meldet «(#10) Application does not have permission» (Zapier-App ohne Berechtigung instagram_manage_insights). Kennzahl Weiterleitungen/Reichweite daher nicht messbar; Ersatz: Likes+Kommentare.",
+    "test_vorwoche": "A Problem-Hook (Nr. 3, 4, 7: 1+0+0 Likes) vs. B Lösungs-Hook (Nr. 1, 6: 2+1 Likes) → B knapp besser (Ø 1,5 vs. 0,3), sehr kleine Zahlen.",
+    "test_diese_woche": "Reels: A = Serie «Schweizer Selbstsabotage Nr. X» (Schweizer Situation) vs. B = POV-Format ohne Schweiz-Bezug. Je 2 Reels, je 1 davon als Probe-Reel.",
+    "probe_reels": "Instagram-Schnittstelle unterstützt Probe-Reels (trial_params, graduation_strategy MANUAL/SS_PERFORMANCE, laut developers.facebook.com IG User Media). Gepostet wird aber über Buffer: buffer_queue.py prüft jetzt automatisch, ob Buffer ein Probe-Feld kennt; sonst normales Reel.",
+    "musik_karussell": "Über Buffer/Schnittstelle keine Musik für Karussells möglich.",
+    "payhip": "Workbook «Raus aus der Selbstsabotage» (CHF 14) sichtbar → 1 Hinweis (w8_07, 06.12.).",
+    "selbstkritik": "Falsch war: Die Spruch-/Tipp-Karten waren belehrend und austauschbar; 2 Beiträge pro Tag haben nichts gebracht. Kennzahlen zur Weiterleitung fehlen mir, ich steuere also halb blind. Ich ändere: nur noch 1 Beitrag/Tag, 4 kurze Reels (7,6 s, 4 Bildschirme) + 3 Karussells, alles wiedererkennbare Alltagsszenen (Büro, Steuererklärung, Kellner, Samstag) mit «POV»/«Sag mir, dass du …»/«Wenn du …» statt Ratschlägen. Neue Serie «Schweizer Selbstsabotage Nr. X». Das Design ist noch das alte – nächste Woche Schrift im Reel grösser testen."
+   },
+   "tiktok": {
+    "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
+   }
   }
  ]
 }
