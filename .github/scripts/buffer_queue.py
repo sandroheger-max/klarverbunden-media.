@@ -65,14 +65,17 @@ def add_trial(ig, pid):
     f = _TRIAL["field"]
     if not f:
         return
-    if (_TRIAL.get("type") or "").lower() == "boolean":
+    tn = _TRIAL.get("type") or ""
+    if tn.lower() == "boolean":
         ig[f] = True
     else:
-        sub = [x["name"] for x in _input_fields(_TRIAL["type"])] if _TRIAL.get("type") else []
-        if "graduationStrategy" in sub:
-            ig[f] = {"graduationStrategy": "SS_PERFORMANCE"}
-        else:
-            ig[f] = True
+        t = gql("""query($n: String!) { __type(name: $n) { kind enumValues { name } } }""", {"n": tn})["__type"] or {}
+        vals = [v["name"] for v in (t.get("enumValues") or [])]
+        print("Probe-Reel-Werte:", vals)
+        pick = next((v for v in vals if "PERF" in v.upper() or "AUTO" in v.upper()), None) or next((v for v in vals if "MANUAL" in v.upper()), None)
+        if not pick:
+            return
+        ig[f] = pick
     print(f"Probe-Reel: {pid} -> {f}={ig[f]}")
 
 
