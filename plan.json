@@ -840,7 +840,7 @@
    "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w8/w8_01_reel_passtscho.mp4"
   ],
   "caption": "Selbstsabotage auf Schweizerisch: «Passt scho», obwohl gar nichts passt.\n\nWer immer «passt scho» sagt, lernt mit der Zeit: Meine Wünsche zählen nicht. Üb es im Kleinen: «Entschuldigung, ich hatte das andere bestellt.» Freundlich bleibt freundlich.\n\nSchick das jemandem, der das gerade braucht.\n\nWann hast du zuletzt «passt scho» gesagt? 👇\n\nFolge @klarverbunden\n\n#selbstsabotage #schweiz #grenzensetzen #selbstwert #neinsagen",
-  "status": "geplant",
+  "status": "in_arbeit",
   "test": "A – Serie «Schweizer Selbstsabotage» (typisch Schweizer Situation)",
   "trial": true,
   "trial_hinweis": "Probe-Reel (Instagram-Schnittstelle: trial_params, graduation_strategy SS_PERFORMANCE). Wird nur gesetzt, wenn Buffer das Feld kennt."
