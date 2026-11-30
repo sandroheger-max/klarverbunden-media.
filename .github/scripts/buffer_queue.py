@@ -87,7 +87,12 @@ def gql(query, variables=None):
         with urllib.request.urlopen(req, timeout=60) as r:
             data = json.load(r)
     except urllib.error.HTTPError as e:
-        raise SystemExit(f"HTTP {e.code}: {e.read().decode()[:800]}")
+        msg = f"HTTP {e.code}: {e.read().decode()[:800]}"
+        if e.code == 401:
+            msg += ("\nBUFFER_SCHLUESSEL_UNGUELTIG: Buffer-Schlüssel abgelaufen oder gelöscht. "
+                    "Neuen Schlüssel erstellen: https://publish.buffer.com/settings/api (Ablauf 1 Jahr) "
+                    "und in GitHub unter Settings > Secrets and variables > Actions bei BUFFER_API_KEY eintragen.")
+        raise SystemExit(msg)
     if data.get("errors"):
         raise RuntimeError(json.dumps(data["errors"], ensure_ascii=False)[:1500])
     return data["data"]

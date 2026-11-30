@@ -22,6 +22,7 @@ on:
     - cron: "23 16 * * *"
 permissions:
   contents: write
+  issues: write
 concurrency: buffer
 jobs:
   buffer:
@@ -35,7 +36,40 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           WINDOW_DAYS: ${{ inputs.tage || '5' }}
           NUR_ID: ${{ inputs.nur_id || '' }}
-        run: python .github/scripts/buffer_queue.py ${{ inputs.modus || 'queue' }}
+        run: |
+          set -o pipefail
+          python .github/scripts/buffer_queue.py ${{ inputs.modus || 'queue' }} 2>&1 | tee "$RUNNER_TEMP/buffer.log"
+      # Bei Fehler ein Issue öffnen -> GitHub schickt Sandro eine E-Mail (nur 1 offenes Issue, keine Flut)
+      - name: Warnung bei Fehler
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN_URL="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          if grep -q "BUFFER_SCHLUESSEL_UNGUELTIG" "$RUNNER_TEMP/buffer.log" 2>/dev/null; then
+            TITLE="Buffer-Schlüssel abgelaufen – Beiträge werden nicht eingeplant"
+            BODY=$(printf 'Buffer lehnt den Schlüssel ab (HTTP 401). Bis das behoben ist, postet nur die Reserve (Claude über Zapier).\n\nSo behebst du es (3 Minuten):\n1. https://publish.buffer.com/settings/api öffnen, «+ New Key», Ablauf **1 Jahr** wählen, Schlüssel kopieren.\n2. In GitHub: Settings → Secrets and variables → Actions → BUFFER_API_KEY → Update, Schlüssel einfügen.\n3. Actions → «Buffer einplanen» → «Run workflow».\n\nDieses Issue schliesst sich selbst, sobald es wieder klappt.\n\nLauf: %s' "$RUN_URL")
+          else
+            TITLE="Buffer einplanen fehlgeschlagen"
+            BODY=$(printf 'Der Lauf «Buffer einplanen» ist fehlgeschlagen. Letzte Zeilen:\n\n```\n%s\n```\n\nLauf: %s\n\nDieses Issue schliesst sich selbst, sobald es wieder klappt.' "$(tail -n 15 "$RUNNER_TEMP/buffer.log" 2>/dev/null)" "$RUN_URL")
+          fi
+          OPEN=$(gh api "repos/${{ github.repository }}/issues?state=open&labels=buffer-warnung" --jq 'length')
+          if [ "$OPEN" = "0" ]; then
+            gh api "repos/${{ github.repository }}/issues" -f title="$TITLE" -f body="$BODY" -f "labels[]=buffer-warnung" -f "assignees[]=${{ github.repository_owner }}" >/dev/null
+            echo "Issue erstellt: $TITLE"
+          else
+            echo "Es gibt schon ein offenes Warn-Issue."
+          fi
+      - name: Warnung schliessen
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh api "repos/${{ github.repository }}/issues?state=open&labels=buffer-warnung" --jq '.[].number'); do
+            gh api -X POST "repos/${{ github.repository }}/issues/$n/comments" -f body="Behoben – Buffer plant wieder ein." >/dev/null
+            gh api -X PATCH "repos/${{ github.repository }}/issues/$n" -f state=closed >/dev/null
+            echo "Issue $n geschlossen"
+          done
       - name: Status speichern
         if: always()
         run: |
