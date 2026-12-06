@@ -22,3 +22,7 @@
 - render.py: `SEC=2.3` (Sekunden pro Bildschirm, TikTok 7–15 s), pro Video optional `kick`, `accent`, `glow` im JSON (Farbvarianten).
 - buffer_queue.py: TikTok nur 2 Tage im Voraus (`TIKTOK_WINDOW_DAYS`, max. 8 bei 4/Tag), Instagram 5 Tage; Workflow 2× täglich (06:23 und 16:23 UTC).
 - stats.json im Hauptordner: Wochenzahlen beider Konten.
+
+## Neu (06.12.2026)
+- render.py: `"style": "hell"` im Reel-JSON → heller Hintergrund, sehr grosse fette Inter-Schrift (A/B-Test Woche 9 gegen das dunkle Design).
+- Buffer-Schlüssel seit 29.11. ungültig (HTTP 401) → gepostet hat nur die Reserve. Sandro muss BUFFER_API_KEY erneuern.

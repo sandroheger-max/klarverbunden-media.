@@ -214,6 +214,73 @@
    "tiktok": {
     "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
    }
+  },
+  {
+   "datum": "2026-12-06",
+   "woche": 9,
+   "instagram": {
+    "follower": 6,
+    "beitraege": 99,
+    "vorwoche_follower": 6,
+    "veraenderung": "±0",
+    "woche_30_11_05_12": "6 Beiträge (4 Reels, 2 Karussells): zusammen 1 Like, 0 Kommentare, 0 neue Follower.",
+    "pro_beitrag": [
+     {
+      "id": "w8_01_reel_passtscho",
+      "likes": 1,
+      "kommentare": 0,
+      "link": "https://www.instagram.com/reel/DgX8XG9PNOi/"
+     },
+     {
+      "id": "w8_02_aufschieben",
+      "likes": 0,
+      "kommentare": 0,
+      "link": "https://www.instagram.com/p/DgahEWblRmK/"
+     },
+     {
+      "id": "w8_03_reel_nachricht",
+      "likes": 0,
+      "kommentare": 0,
+      "link": "https://www.instagram.com/reel/DgdF3cZTA51/"
+     },
+     {
+      "id": "w8_04_neinsagen_buero",
+      "likes": 0,
+      "kommentare": 0,
+      "link": "https://www.instagram.com/p/DgfqtTHDYLH/"
+     },
+     {
+      "id": "w8_05_reel_kompliment",
+      "likes": 0,
+      "kommentare": 0,
+      "link": "https://www.instagram.com/reel/DgiPa9As1sU/"
+     },
+     {
+      "id": "w8_06_reel_samstag",
+      "likes": 0,
+      "kommentare": 0,
+      "link": "https://www.instagram.com/reel/Dgk0NaEgUZB/"
+     }
+    ],
+    "reichweite_shares_saved_watchtime": "NICHT abrufbar – erneut «(#10) Application does not have permission» (Zapier-Instagram-Verbindung ohne Statistik-Berechtigung). Kennzahl Weiterleitungen/Reichweite nicht messbar.",
+    "beste": [
+     {
+      "thema": "Schweizer Selbstsabotage Nr. 1 – «Passt scho»",
+      "format": "Reel",
+      "likes": 1,
+      "link": "https://www.instagram.com/reel/DgX8XG9PNOi/"
+     }
+    ],
+    "test_vorwoche": "A Serie «Schweizer Selbstsabotage» (Nr. 1, 2: 1+0 Likes) vs. B POV ohne Schweiz (0+0) → A minimal besser, aber nicht aussagekräftig. Serie wird Standard für alle Reels.",
+    "test_diese_woche": "Reels-Design: A = hell, sehr grosse fette Schrift (w9_01, w9_05) vs. B = bisheriges dunkles Serifen-Design (w9_03, w9_06). Inhalt bei allen gleich: Serie Nr. 3–6.",
+    "probe_reels": "w9_01 (A) und w9_03 (B) mit trial:true. Wirkt nur, wenn über Buffer gepostet wird – Buffer-Schlüssel ist aber ungültig.",
+    "payhip": "Workbook (CHF 14) sichtbar → Hinweis in w9_07 (13.12.).",
+    "buffer_problem": "Buffer-Schlüssel seit 29.11. ungültig (HTTP 401, 28 von 30 Läufen fehlgeschlagen). Gepostet hat nur die Reserve über Zapier – vermutlich ohne Probe-Reel-Funktion.",
+    "selbstkritik": "Falsch war: Woche 8 hatte praktisch keine Reichweite (1 Like auf 6 Beiträge). Das dunkle, elegante Design mit kleiner Schrift stoppt beim Scrollen niemanden, und die Hooks waren zu abstrakt («Selbstsabotage auf Schweizerisch»). Ich steuere weiterhin blind, weil Reichweite/Weiterleitungen fehlen. Ich ändere: helles Design mit sehr grosser Schrift als Test, Serie in Mundart-Sätzen («Mal luege», «nach de Feiertäg», «es isch scho guet so»), saisonale Themen (Weihnachten/Feiertage), konkrete Szene schon auf dem ersten Bildschirm. Wichtigster Hebel ausserhalb meiner Reichweite: Statistik-Berechtigung und Buffer-Schlüssel."
+   },
+   "tiktok": {
+    "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
+   }
   }
  ]
 }

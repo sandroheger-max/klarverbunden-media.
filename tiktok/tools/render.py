@@ -19,9 +19,17 @@ CSS = """*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;backgr
 .foot{position:absolute;bottom:330px;left:0;right:0;text-align:center;font:500 32px I;color:rgba(243,235,221,.55);letter-spacing:.04em}
 .dots{position:absolute;bottom:260px;left:0;right:0;display:flex;justify-content:center;gap:14px}
 .dots i{width:12px;height:12px;border-radius:50%;background:rgba(243,235,221,.25)}.dots i.on{background:#e8a04a}"""
+# Stil «hell» (ab Woche 9): heller Hintergrund, sehr grosse fette Schrift (im JSON "style": "hell")
+HELL = """body{background:#f4e9d4}.bg{background:radial-gradient(circle at 85% 8%,#ffd98a 0,rgba(255,217,138,.5) 30%,transparent 62%)}
+.wrap{padding:0 90px}.kick{left:90px;top:280px;font:800 34px I;letter-spacing:.2em;color:#c2412d}
+.t{font-family:I;font-style:normal;font-weight:800;font-size:104px;line-height:1.14;color:#16130f;letter-spacing:-.01em}
+.hook .t{font-family:I;font-weight:900;font-size:124px;line-height:1.06}.last .t{color:#c2412d}
+.line{background:#c2412d;width:160px;height:10px}.foot{color:rgba(22,19,15,.55);font-weight:600}
+.dots i{background:rgba(22,19,15,.2)}.dots i.on{background:#c2412d}"""
 HANDLE = os.environ.get("HANDLE", "@gedankentanken39"); KICK = os.environ.get("KICK", "GEDANKENTANKEN")
 def page(text, i, n, r={}):
     css = CSS.replace("#e8a04a", r.get("accent", "#e8a04a")).replace("#3a2a1a", r.get("glow", "#3a2a1a"))
+    if r.get("style") == "hell": css += HELL
     kick = html.escape(r.get("kick", KICK))
     cls = "hook" if i == 0 else ("last" if i == n - 1 else "")
     dots = "".join(f'<i class="{"on" if k == i else ""}"></i>' for k in range(n))
@@ -41,7 +49,7 @@ with sync_playwright() as p:
         n = len(r["screens"])
         for i, t in enumerate(r["screens"]):
             pg.set_content(page(t, i, n, r)); pg.evaluate("document.fonts.ready.then(()=>1)")
-            ok = pg.evaluate("document.fonts.check('650 96px F')" if i == 0 else "document.fonts.check('italic 84px FI')")
+            ok = pg.evaluate("document.fonts.check('800 104px I')" if r.get("style") == "hell" else ("document.fonts.check('650 96px F')" if i == 0 else "document.fonts.check('italic 84px FI')"))
             assert ok, pg.evaluate("[...document.fonts].map(f=>f.family+f.style+f.weight+f.status).join(',')")
             pg.screenshot(path=f"{d}/s{i}.png")
     b.close()
