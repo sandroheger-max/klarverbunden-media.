@@ -281,6 +281,67 @@
    "tiktok": {
     "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
    }
+  },
+  {
+   "datum": "2026-12-13",
+   "woche": 10,
+   "instagram": {
+    "follower": 6,
+    "beitraege": 108,
+    "vorwoche_follower": 6,
+    "veraenderung": "±0",
+    "woche_07_12_13_12": "5 Beiträge veröffentlicht (3 Reels, 2 Karussells): zusammen 0 Likes, 0 Kommentare, 0 neue Follower. w9_06 (12.12.) wurde nicht gepostet (Reserve gescheitert), w9_07 steht für heute 18:27 an.",
+    "pro_beitrag": [
+     {
+      "id": "w9_01_reel_apero",
+      "likes": 0,
+      "kommentare": 0,
+      "link": "https://www.instagram.com/reel/Dgp9yltxcqd/"
+     },
+     {
+      "id": "w9_02_ueberdenken",
+      "likes": 0,
+      "kommentare": 0,
+      "link": "https://www.instagram.com/p/DgsinOfjQ8Z/"
+     },
+     {
+      "id": "w9_03_reel_feiertaeg",
+      "likes": 0,
+      "kommentare": 0,
+      "link": "https://www.instagram.com/reel/DgvHX6iuA8I/"
+     },
+     {
+      "id": "w9_04_grenzen_feiertage",
+      "likes": 0,
+      "kommentare": 0,
+      "link": "https://www.instagram.com/p/DgxsKDqF4oR/"
+     },
+     {
+      "id": "w9_05_reel_lohn",
+      "likes": 0,
+      "kommentare": 0,
+      "link": "https://www.instagram.com/reel/Dg0RDBDB2HX/"
+     }
+    ],
+    "reichweite_shares_saved_watchtime": "NICHT abrufbar – Insights-Aufruf für w9_05 erneut «(#10) Application does not have permission». Kennzahl Weiterleitungen/Reichweite weiterhin nicht messbar.",
+    "beste": [
+     {
+      "thema": "Selbstsabotage-Sätze (Vorwoche, w8_07)",
+      "format": "Karussell",
+      "likes": 1,
+      "link": "https://www.instagram.com/p/DgnZBhHjPTf/"
+     }
+    ],
+    "test_vorwoche": "A helles Design (w9_01, w9_05: 0+0 Likes) vs. B dunkles Design (w9_03: 0 Likes; w9_06 nicht gepostet) → kein Gewinner messbar. Hell bleibt Standard, weil auf dem Handy besser lesbar.",
+    "test_diese_woche": "Reel-Länge: A = 2 Bildschirme (~5,4 s, Schleife: w10_01, w10_05) vs. B = 4 Bildschirme (~8,4 s, kleine Geschichte: w10_03, w10_06). Alle hell, Serie Nr. 7–10.",
+    "probe_reels": "w10_01 und w10_03 mit trial:true – wirkt nur über Buffer; Buffer-Schlüssel ist weiterhin ungültig, die Reserve postet ohne Probe-Funktion. Sandro kann ein Reel in der App als «Probe» veröffentlichen.",
+    "payhip": "Workbook (CHF 14) sichtbar → Hinweis in w10_04 (17.12.).",
+    "buffer_problem": "Buffer-Schlüssel seit 29.11. ungültig (HTTP 401), auch heute 06:28 UTC. Alle Läufe «Buffer einplanen» schlagen fehl.",
+    "selbstkritik": "Falsch war: Ich habe zwei Wochen lang das Design getestet, obwohl die Beiträge offenbar fast niemandem gezeigt werden (0 Likes auf 5 Beiträge, auch keine Zufallslikes). Bei null Reichweite misst ein A/B-Test nichts. Das Problem liegt eher in der Verteilung (Reserve-Posting über Zapier, keine Probe-Reels, keine Interaktion vom Konto selbst) als im Design. Ich ändere: kürzere Reels mit Schleife (Wiedergabedauer zählt), saisonale Weihnachts-Szenen, die man Kolleginnen weiterleitet; und ich sage Sandro klar, dass ohne Buffer-Schlüssel, Statistik-Berechtigung und 1–2 Probe-Reels von Hand kein Wachstum messbar oder wahrscheinlich ist."
+   },
+   "tiktok": {
+    "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
+   }
   }
  ]
 }
