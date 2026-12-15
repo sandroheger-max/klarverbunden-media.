@@ -1056,9 +1056,10 @@
       "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w10/w10_01_reel_geschenke.mp4"
     ],
     "caption": "Aufschieben bei Weihnachtsgeschenken: «Ich han no Ziit» – bis zum 23. Dezember.\n\nAufschieben fühlt sich jedes Jahr gleich an: Es ist ja noch so viel Zeit. Hilft: heute eine Liste mit Namen machen und für eine Person bestellen. Nur eine.\n\nSchick das jemandem, der das gerade braucht.\n\nWie viele Geschenke hast du schon? 👇\n\nFolge @klarverbunden\n\n#aufschieben #weihnachtsgeschenke #selbstsabotage #schweiz #weihnachten",
-    "status": "in_arbeit",
+    "status": "veröffentlicht",
     "test": "A – sehr kurz: 2 Bildschirme (~4 s, Schleife)",
-    "trial": true
+    "trial": true,
+    "media_id": "17873393247660109"
   },
   {
     "id": "w10_02_weihnachtsessen",
