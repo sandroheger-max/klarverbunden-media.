@@ -1120,8 +1120,9 @@
       "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w10/w10_05_reel_ferien.mp4"
     ],
     "caption": "Grenzen setzen in den Ferien: Die Abwesenheitsnotiz ist an – nur du nicht.\n\nWer in den Ferien «nur schnell» Mails liest, ist nie richtig weg. Hilft: Mail-App für die Feiertage vom Startbildschirm nehmen und eine Person als Vertretung nennen. Die Welt wartet bis zum 5. Januar.\n\nSchick das jemandem, der das gerade braucht.\n\nLiest du in den Ferien Mails: ja, nein oder «nur kurz»? 👇\n\nFolge @klarverbunden\n\n#grenzensetzen #ferien #selbstsabotage #schweiz #feiertage",
-    "status": "in_arbeit",
-    "test": "A – sehr kurz: 2 Bildschirme (~4 s, Schleife)"
+    "status": "veröffentlicht",
+    "test": "A – sehr kurz: 2 Bildschirme (~4 s, Schleife)",
+    "media_id": "18673157566015473"
   },
   {
     "id": "w10_06_reel_januar",
