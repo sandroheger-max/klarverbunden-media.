@@ -342,6 +342,79 @@
    "tiktok": {
     "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
    }
+  },
+  {
+   "datum": "2026-12-20",
+   "woche": 11,
+   "instagram": {
+    "follower": 6,
+    "beitraege": 121,
+    "vorwoche_follower": 6,
+    "veraenderung": "±0",
+    "woche_14_12_20_12": "6 Beiträge veröffentlicht (3 Reels, 3 Karussells): zusammen 0 Likes, 0 Kommentare, 0 neue Follower. Alle Beiträge erscheinen 1 Tag später als geplant (Reserve postet den Vortag nach), w10_06 und w10_07 stehen noch aus.",
+    "pro_beitrag": [
+     {
+      "id": "w9_07_sonntagabend",
+      "likes": 0,
+      "kommentare": 0,
+      "gepostet": "14.12.",
+      "link": "https://www.instagram.com/p/Dg7_YvMDId8/"
+     },
+     {
+      "id": "w10_01_reel_geschenke",
+      "likes": 0,
+      "kommentare": 0,
+      "gepostet": "15.12.",
+      "link": "https://www.instagram.com/reel/Dg-kI5kO8IF/"
+     },
+     {
+      "id": "w10_02_weihnachtsessen",
+      "likes": 0,
+      "kommentare": 0,
+      "gepostet": "16.12.",
+      "link": "https://www.instagram.com/p/DhBI9KPF6bf/"
+     },
+     {
+      "id": "w10_03_reel_wichteln",
+      "likes": 0,
+      "kommentare": 0,
+      "gepostet": "17.12.",
+      "link": "https://www.instagram.com/reel/DhDtxcBBY4G/"
+     },
+     {
+      "id": "w10_04_jahresende",
+      "likes": 0,
+      "kommentare": 0,
+      "gepostet": "18.12.",
+      "link": "https://www.instagram.com/p/DhGSjPzDeWs/"
+     },
+     {
+      "id": "w10_05_reel_ferien",
+      "likes": 0,
+      "kommentare": 0,
+      "gepostet": "19.12.",
+      "link": "https://www.instagram.com/reel/DhI3Vdqtf6e/"
+     }
+    ],
+    "reichweite_shares_saved_watchtime": "NICHT abrufbar – Aufruf mit insights.metric(reach,shares,saved) erneut «(#10) Application does not have permission for this action». Kennzahl Weiterleitungen/Reichweite nicht messbar (4. Woche in Folge).",
+    "beste": [
+     {
+      "thema": "Selbstsabotage-Sätze (w8_07, 06.12.)",
+      "format": "Karussell",
+      "likes": 1,
+      "link": "https://www.instagram.com/p/DgnZBhHjPTf/"
+     }
+    ],
+    "test_vorwoche": "Reel-Länge A 2 Bildschirme (w10_01, w10_05: 0+0 Likes) vs. B 4 Bildschirme (w10_03: 0 Likes, w10_06 noch nicht gepostet) → kein Gewinner messbar. Neuer Standard als Mitte: 3 Bildschirme (~7,6 s).",
+    "test_diese_woche": "Sprache des ersten Bildschirms: A = Mundart-Hook (w11_01 «Nimmsch no chli Gratin?», w11_05 «Das wär doch nöd nötig gsi!») vs. B = Hochdeutsch-Hook mit Suchwort (w11_03 Überdenken, w11_06 Aufschieben). Hochdeutsch ist für die Instagram-Suche besser lesbar, Mundart wiedererkennbarer.",
+    "probe_reels": "w11_01 und w11_03 mit trial:true – wirkt nur über Buffer; Buffer-Schlüssel weiterhin ungültig (HTTP 401, auch 20.12. 12:38 UTC). Sandro kann ein Reel in der App als «Probe» veröffentlichen.",
+    "payhip": "Workbook «Raus aus der Selbstsabotage» (CHF 14) sichtbar → Hinweis in w11_07 (27.12.).",
+    "buffer_problem": "Buffer-Schlüssel seit 29.11. ungültig (HTTP 401). Folge: Reserve postet jeweils einen Tag zu spät.",
+    "selbstkritik": "Falsch war: Ich habe die dritte Woche in Folge einen A/B-Test gemacht, obwohl bei 0 Likes auf allen Beiträgen nichts messbar ist – und ich habe nicht bemerkt, dass alle Beiträge seit dem 12.12. einen Tag zu spät erscheinen (Weihnachtsthemen kommen so teils verspätet). Ich ändere: Reels auf 3 Bildschirme vereinheitlicht, Themen genau auf die Feiertage gelegt (Familienfeste, Geschenke, «zwischen den Jahren»), Test jetzt zur Sprache des Hooks (Suchbarkeit). Ehrlich: Ohne Buffer-Schlüssel und Statistik-Berechtigung steuere ich weiter blind; ein von Hand veröffentlichtes Probe-Reel wäre der grösste Hebel, den Sandro in 2 Minuten selbst ziehen kann."
+   },
+   "tiktok": {
+    "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
+   }
   }
  ]
 }

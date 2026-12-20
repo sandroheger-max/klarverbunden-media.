@@ -1152,5 +1152,105 @@
     "caption": "Grenzen setzen an Weihnachten: Wenn du alles für alle organisierst.\n\nViele machen an Weihnachten die ganze Arbeit, weil es sonst niemand tut – oder weil sie nie gefragt haben. Grenzen setzen heisst hier: Aufgaben verteilen und dich auch hinsetzen.\n\nSchick das jemandem, der das gerade braucht.\n\nWer organisiert bei euch Weihnachten? 👇\n\nFolge @klarverbunden\n\n#grenzensetzen #weihnachten #familie #selbstsabotage #schweiz",
     "status": "geplant",
     "test": "kein Test (Karussell)"
+  },
+  {
+    "id": "w11_01_reel_gratin",
+    "when_zurich": "2026-12-21T18:27",
+    "type": "reel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_01_reel_gratin.mp4"
+    ],
+    "caption": "Nein sagen bei Grosi: «Nimmsch no chli Gratin?» – und du sagst wieder ja.\n\nNein sagen fällt am schwersten bei Menschen, die es lieb meinen. Ein freundlicher Satz reicht: «Es isch mega fein gsi, ich bin pumpevoll.» Niemand ist beleidigt, wenn du satt bist.\n\nSchick das jemandem, der das gerade braucht.\n\nWer fragt bei euch immer «Nimmsch no chli»? 👇\n\nFolge @klarverbunden\n\n#neinsagen #weihnachten #familie #selbstsabotage #schweiz",
+    "status": "geplant",
+    "test": "A – Mundart-Hook auf dem ersten Bildschirm (3 Bildschirme, Schleife)",
+    "trial": true
+  },
+  {
+    "id": "w11_02_marathon",
+    "when_zurich": "2026-12-22T18:27",
+    "type": "carousel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_02_marathon_01.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_02_marathon_02.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_02_marathon_03.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_02_marathon_04.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_02_marathon_05.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_02_marathon_06.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_02_marathon_07.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_02_marathon_08.jpg"
+    ],
+    "caption": "Grenzen setzen an Weihnachten: 3 Familienfeste an 2 Tagen.\n\nViele fahren an Weihnachten von Fest zu Fest, damit niemand enttäuscht ist – und sind am Ende selbst erschöpft. Grenzen setzen heisst hier: weniger Orte, dafür richtig da sein.\n\nSchick das jemandem, der das gerade braucht.\n\nWie viele Feste habt ihr dieses Jahr? 👇\n\nFolge @klarverbunden\n\n#grenzensetzen #weihnachten #familie #selbstsabotage #schweiz",
+    "status": "geplant",
+    "test": "kein Test (Karussell)"
+  },
+  {
+    "id": "w11_03_reel_dirauch",
+    "when_zurich": "2026-12-23T18:27",
+    "type": "reel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_03_reel_dirauch.mp4"
+    ],
+    "caption": "Überdenken an Weihnachten: Du schreibst einen langen Gruss – und bekommst nur «Dir auch.»\n\nÜberdenken macht aus einer kurzen Antwort ein Drama. Meistens steckt dahinter nur Stress, ein leerer Akku oder jemand, der einfach kurz schreibt. Hilft: die Nachricht einmal lesen, Handy weglegen, nicht nachfragen.\n\nSchick das jemandem, der das gerade braucht.\n\nWas war die kürzeste Antwort, die du je bekommen hast? 👇\n\nFolge @klarverbunden\n\n#überdenken #weihnachten #freundschaft #selbstsabotage #schweiz",
+    "status": "geplant",
+    "test": "B – Hochdeutsch-Hook auf dem ersten Bildschirm (3 Bildschirme, Schleife)",
+    "trial": true
+  },
+  {
+    "id": "w11_04_wiederfuenfzehn",
+    "when_zurich": "2026-12-24T18:27",
+    "type": "carousel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_04_wiederfuenfzehn_01.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_04_wiederfuenfzehn_02.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_04_wiederfuenfzehn_03.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_04_wiederfuenfzehn_04.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_04_wiederfuenfzehn_05.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_04_wiederfuenfzehn_06.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_04_wiederfuenfzehn_07.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_04_wiederfuenfzehn_08.jpg"
+    ],
+    "caption": "Selbstwert an Weihnachten: Sag mir, dass du in der Familie wieder 15 bist, ohne es zu sagen.\n\nAm Familientisch rutschen viele in ihre alte Rolle – egal, wie erwachsen sie sonst sind. Das ist normal. Du darfst trotzdem als die Person dasitzen, die du heute bist.\n\nSchick das jemandem, der das gerade braucht.\n\nWelche Szene passiert bei euch sicher: 1, 2, 3, 4, 5 oder 6? 👇\n\nFolge @klarverbunden\n\n#selbstwert #weihnachten #familie #selbstsabotage #schweiz",
+    "status": "geplant",
+    "test": "kein Test (Karussell)"
+  },
+  {
+    "id": "w11_05_reel_noednoetig",
+    "when_zurich": "2026-12-25T18:27",
+    "type": "reel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_05_reel_noednoetig.mp4"
+    ],
+    "caption": "Selbstwert an Weihnachten: «Das wär doch nöd nötig gsi!» – obwohl du dir genau das gewünscht hast.\n\nWer sich bei jedem Geschenk entschuldigt, sagt sich selbst: Ich bin das nicht wert. Ein ehrliches «Merci, ich freu mich» ist für die andere Person das schönste Dankeschön.\n\nSchick das jemandem, der das gerade braucht.\n\nSagst du auch «Das wär nöd nötig gsi»? 👇\n\nFolge @klarverbunden\n\n#selbstwert #weihnachten #geschenke #selbstsabotage #schweiz",
+    "status": "geplant",
+    "test": "A – Mundart-Hook auf dem ersten Bildschirm (3 Bildschirme, Schleife)"
+  },
+  {
+    "id": "w11_06_reel_zwischenjahren",
+    "when_zurich": "2026-12-26T18:27",
+    "type": "reel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_06_reel_zwischenjahren.mp4"
+    ],
+    "caption": "Aufschieben zwischen den Jahren: Der Plan war gross, der Pyjama ist geblieben.\n\nAufschieben passiert oft, wenn die Liste zu lang ist. Hilft: aus den vier Plänen einen auswählen und dafür 20 Minuten reservieren. Der Rest darf Ferien sein – ohne schlechtes Gewissen.\n\nSchick das jemandem, der das gerade braucht.\n\nWas steht auf deiner Liste «zwischen den Jahren»? 👇\n\nFolge @klarverbunden\n\n#aufschieben #zwischendenjahren #feiertage #selbstsabotage #schweiz",
+    "status": "geplant",
+    "test": "B – Hochdeutsch-Hook auf dem ersten Bildschirm (3 Bildschirme, Schleife)"
+  },
+  {
+    "id": "w11_07_welchertag",
+    "when_zurich": "2026-12-27T18:27",
+    "type": "carousel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_07_welchertag_01.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_07_welchertag_02.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_07_welchertag_03.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_07_welchertag_04.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_07_welchertag_05.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_07_welchertag_06.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_07_welchertag_07.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w11/w11_07_welchertag_08.jpg"
+    ],
+    "caption": "Selbstsabotage zwischen den Jahren: Du weisst nicht mal, welcher Tag heute ist.\n\nSelbstsabotage zeigt sich jetzt oft als schlechtes Gewissen fürs Ausruhen oder als 14 Vorsätze auf einmal. Wähl einen kleinen Schritt und fang heute an. Wenn du dabei Begleitung willst: Das Workbook «Raus aus der Selbstsabotage» mit 30 Tagesübungen findest du über den Link in der Bio.\n\nSchick das jemandem, der das gerade braucht.\n\nWelcher Tag ist heute – ohne nachzuschauen? 👇\n\nFolge @klarverbunden\n\n#selbstsabotage #zwischendenjahren #vorsätze #aufschieben #schweiz",
+    "status": "geplant",
+    "test": "kein Test (Karussell, Verkaufshinweis Workbook)"
   }
 ]
