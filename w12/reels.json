@@ -1,0 +1,18 @@
+[
+ {"id":"w12_01_reel_mail","kick":"SCHWEIZER SELBSTSABOTAGE NR. 15","date":"2026-12-28","style":"hell",
+  "screens":["Aufschieben:\nDu musst nur\neine Mail\nbeantworten.","Sie liegt seit\ndem 19. Dezember\nim Posteingang.","Wie lange liegt\ndeine schon?\n1 = eine Woche\n2 = seit Oktober"],
+  "test":"A – letzter Bildschirm stellt eine Frage mit 1/2 zum Kommentieren (3 Bildschirme, Schleife)",
+  "caption":"Aufschieben einer einzigen Mail – seit dem 19. Dezember.\n\nAufschieben wird mit jedem Tag schwerer, weil die Entschuldigung im Kopf immer länger wird. Hilft: heute zwei Sätze schreiben, ohne «Sorry für die späte Antwort». Niemand zählt die Tage so genau wie du.\n\nSchick das jemandem, der das gerade braucht.\n\n1 oder 2? 👇\n\nFolge @klarverbunden\n\n#aufschieben #prokrastination #büroalltag #selbstsabotage #schweiz"},
+ {"id":"w12_03_reel_malluege","kick":"SCHWEIZER SELBSTSABOTAGE NR. 16","date":"2026-12-30","style":"hell",
+  "screens":["Nein sagen\nauf Schweizerisch:","«Chunnsch au\na d Silvester-\nparty?»\n«Mal luege.»","Alle wissen:\n«Mal luege»\nheisst Nein.\nAusser du."],
+  "test":"B – kein Aufruf auf dem Bildschirm, nur Pointe und Schleife (3 Bildschirme)",
+  "caption":"Nein sagen auf Schweizerisch: «Mal luege.»\n\nNein sagen fällt vielen so schwer, dass sie es verpacken – und sich dann bis am 31. Dezember selbst unter Druck setzen. Ein ehrliches «Ich bleib dasmal dihei» ist freundlicher als drei Tage «mal luege».\n\nSchick das jemandem, der das gerade braucht.\n\nWas sagst du statt Nein? 👇\n\nFolge @klarverbunden\n\n#neinsagen #silvester #mundart #selbstsabotage #schweiz"},
+ {"id":"w12_04_reel_esguetsneus","kick":"SCHWEIZER SELBSTSABOTAGE NR. 17","date":"2026-12-31","style":"hell",
+  "screens":["Überdenken\num 00:03 Uhr:","Schreib ich ihm\n«Es guets Neus»?\nEr hat sich 2026\nnie gemeldet.","Welches Team\nbist du?\n1 = schreiben\n2 = Handy weg"],
+  "test":"A – letzter Bildschirm stellt eine Frage mit 1/2 zum Kommentieren (3 Bildschirme, Schleife)",
+  "caption":"Überdenken um 00:03 Uhr: Schreib ich ihm «Es guets Neus»?\n\nÜberdenken in der Silvesternacht ist normal – Mitternacht macht vieles grösser, als es ist. Hilft: die Nachricht schreiben, aber erst am 1. Januar am Mittag entscheiden, ob du sie schickst.\n\nSchick das jemandem, der das gerade braucht.\n\nTeam 1 oder Team 2? 👇\n\nFolge @klarverbunden\n\n#überdenken #silvester #beziehung #selbstsabotage #schweiz"},
+ {"id":"w12_06_reel_rueckblick","kick":"SCHWEIZER SELBSTSABOTAGE NR. 18","date":"2027-01-02","style":"hell",
+  "screens":["Selbstwert\nam 2. Januar:","Alle posten\n«Mein 2026\nin 12 Bildern».","Du hast 11 Fotos\nvom Znacht.\nUnd ein Jahr, das\ntrotzdem zählt."],
+  "test":"B – kein Aufruf auf dem Bildschirm, nur Pointe und Schleife (3 Bildschirme)",
+  "caption":"Selbstwert am 2. Januar: Alle zeigen ihr Jahr in 12 Bildern.\n\nSelbstwert leidet, wenn du dein ganzes Jahr mit den besten 12 Momenten von anderen vergleichst. Hilft: drei Dinge aufschreiben, die du 2026 geschafft hast – auch kleine. Die sieht niemand auf Instagram, aber sie zählen.\n\nSchick das jemandem, der das gerade braucht.\n\nWas ist dein kleinster Erfolg 2026? 👇\n\nFolge @klarverbunden\n\n#selbstwert #jahresrückblick #vergleichen #selbstsabotage #schweiz"}
+]

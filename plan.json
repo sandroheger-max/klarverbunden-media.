@@ -1259,5 +1259,105 @@
     "caption": "Selbstsabotage zwischen den Jahren: Du weisst nicht mal, welcher Tag heute ist.\n\nSelbstsabotage zeigt sich jetzt oft als schlechtes Gewissen fürs Ausruhen oder als 14 Vorsätze auf einmal. Wähl einen kleinen Schritt und fang heute an. Wenn du dabei Begleitung willst: Das Workbook «Raus aus der Selbstsabotage» mit 30 Tagesübungen findest du über den Link in der Bio.\n\nSchick das jemandem, der das gerade braucht.\n\nWelcher Tag ist heute – ohne nachzuschauen? 👇\n\nFolge @klarverbunden\n\n#selbstsabotage #zwischendenjahren #vorsätze #aufschieben #schweiz",
     "status": "geplant",
     "test": "kein Test (Karussell, Verkaufshinweis Workbook)"
+  },
+  {
+    "id": "w12_01_reel_mail",
+    "when_zurich": "2026-12-28T18:27",
+    "type": "reel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_01_reel_mail.mp4"
+    ],
+    "caption": "Aufschieben einer einzigen Mail – seit dem 19. Dezember.\n\nAufschieben wird mit jedem Tag schwerer, weil die Entschuldigung im Kopf immer länger wird. Hilft: heute zwei Sätze schreiben, ohne «Sorry für die späte Antwort». Niemand zählt die Tage so genau wie du.\n\nSchick das jemandem, der das gerade braucht.\n\n1 oder 2? 👇\n\nFolge @klarverbunden\n\n#aufschieben #prokrastination #büroalltag #selbstsabotage #schweiz",
+    "status": "geplant",
+    "test": "A – letzter Bildschirm stellt eine Frage mit 1/2 zum Kommentieren (3 Bildschirme, Schleife)",
+    "trial": true
+  },
+  {
+    "id": "w12_02_silvester",
+    "when_zurich": "2026-12-29T18:27",
+    "type": "carousel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_02_silvester_01.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_02_silvester_02.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_02_silvester_03.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_02_silvester_04.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_02_silvester_05.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_02_silvester_06.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_02_silvester_07.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_02_silvester_08.jpg"
+    ],
+    "caption": "Grenzen setzen an Silvester: Du willst eigentlich nur um 22 Uhr ins Bett.\n\nGrenzen setzen ist an Silvester besonders schwer, weil alle «etwas Grosses» erwarten. Dabei reicht ein Satz, am besten vorher gesagt: «Ich bleib bis 23 Uhr.» Wer früh geht, startet ausgeschlafen ins neue Jahr.\n\nSchick das jemandem, der das gerade braucht.\n\nParty oder Sofa? 👇\n\nFolge @klarverbunden\n\n#grenzensetzen #silvester #neinsagen #selbstsabotage #schweiz",
+    "status": "geplant",
+    "test": "kein Test (Karussell)"
+  },
+  {
+    "id": "w12_03_reel_malluege",
+    "when_zurich": "2026-12-30T18:27",
+    "type": "reel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_03_reel_malluege.mp4"
+    ],
+    "caption": "Nein sagen auf Schweizerisch: «Mal luege.»\n\nNein sagen fällt vielen so schwer, dass sie es verpacken – und sich dann bis am 31. Dezember selbst unter Druck setzen. Ein ehrliches «Ich bleib dasmal dihei» ist freundlicher als drei Tage «mal luege».\n\nSchick das jemandem, der das gerade braucht.\n\nWas sagst du statt Nein? 👇\n\nFolge @klarverbunden\n\n#neinsagen #silvester #mundart #selbstsabotage #schweiz",
+    "status": "geplant",
+    "test": "B – kein Aufruf auf dem Bildschirm, nur Pointe und Schleife (3 Bildschirme)",
+    "trial": true
+  },
+  {
+    "id": "w12_04_reel_esguetsneus",
+    "when_zurich": "2026-12-31T18:27",
+    "type": "reel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_04_reel_esguetsneus.mp4"
+    ],
+    "caption": "Überdenken um 00:03 Uhr: Schreib ich ihm «Es guets Neus»?\n\nÜberdenken in der Silvesternacht ist normal – Mitternacht macht vieles grösser, als es ist. Hilft: die Nachricht schreiben, aber erst am 1. Januar am Mittag entscheiden, ob du sie schickst.\n\nSchick das jemandem, der das gerade braucht.\n\nTeam 1 oder Team 2? 👇\n\nFolge @klarverbunden\n\n#überdenken #silvester #beziehung #selbstsabotage #schweiz",
+    "status": "geplant",
+    "test": "A – letzter Bildschirm stellt eine Frage mit 1/2 zum Kommentieren (3 Bildschirme, Schleife)"
+  },
+  {
+    "id": "w12_05_vorsaetze",
+    "when_zurich": "2027-01-01T18:27",
+    "type": "carousel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_05_vorsaetze_01.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_05_vorsaetze_02.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_05_vorsaetze_03.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_05_vorsaetze_04.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_05_vorsaetze_05.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_05_vorsaetze_06.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_05_vorsaetze_07.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_05_vorsaetze_08.jpg"
+    ],
+    "caption": "Selbstsabotage mit Vorsätzen: 6 Vorsätze, die am 3. Januar schon vorbei sind.\n\nSelbstsabotage beginnt oft mit einem zu grossen Plan. Wer am 1. Januar alles ändern will, gibt am 3. Januar auf – nicht aus Faulheit, sondern weil der Plan nicht in den Alltag passt. Die kleine Version hält länger.\n\nSchick das jemandem, der das gerade braucht.\n\nWelchen Vorsatz hast du? 👇\n\nDas Workbook «Raus aus der Selbstsabotage» findest du über den Link in der Bio.\n\nFolge @klarverbunden\n\n#selbstsabotage #vorsätze #neujahr #gewohnheiten #schweiz",
+    "status": "geplant",
+    "test": "kein Test (Karussell, Verkaufshinweis Workbook)"
+  },
+  {
+    "id": "w12_06_reel_rueckblick",
+    "when_zurich": "2027-01-02T18:27",
+    "type": "reel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_06_reel_rueckblick.mp4"
+    ],
+    "caption": "Selbstwert am 2. Januar: Alle zeigen ihr Jahr in 12 Bildern.\n\nSelbstwert leidet, wenn du dein ganzes Jahr mit den besten 12 Momenten von anderen vergleichst. Hilft: drei Dinge aufschreiben, die du 2026 geschafft hast – auch kleine. Die sieht niemand auf Instagram, aber sie zählen.\n\nSchick das jemandem, der das gerade braucht.\n\nWas ist dein kleinster Erfolg 2026? 👇\n\nFolge @klarverbunden\n\n#selbstwert #jahresrückblick #vergleichen #selbstsabotage #schweiz",
+    "status": "geplant",
+    "test": "B – kein Aufruf auf dem Bildschirm, nur Pointe und Schleife (3 Bildschirme)"
+  },
+  {
+    "id": "w12_07_ersterarbeitstag",
+    "when_zurich": "2027-01-03T18:27",
+    "type": "carousel",
+    "media": [
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_07_ersterarbeitstag_01.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_07_ersterarbeitstag_02.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_07_ersterarbeitstag_03.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_07_ersterarbeitstag_04.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_07_ersterarbeitstag_05.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_07_ersterarbeitstag_06.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_07_ersterarbeitstag_07.jpg",
+      "https://raw.githubusercontent.com/sandroheger-max/klarverbunden-media./main/w12/w12_07_ersterarbeitstag_08.jpg"
+    ],
+    "caption": "Aufschieben am Sonntagabend: Morgen ist der erste Arbeitstag nach den Ferien.\n\nAufschieben vom Schlafen ist am letzten Ferientag besonders typisch: Noch eine Folge, damit der Sonntag nicht aufhört. Hilft: für morgen nur ein Ziel – ankommen. Alles andere darf ab Dienstag passieren.\n\nSchick das jemandem, der das gerade braucht.\n\nWie viele ungelesene Mails schätzt du? 👇\n\nFolge @klarverbunden\n\n#aufschieben #sonntagabend #arbeit #selbstsabotage #schweiz",
+    "status": "geplant",
+    "test": "kein Test (Karussell)"
   }
 ]
