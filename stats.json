@@ -1,420 +1,519 @@
 {
- "hinweis": "Wöchentliche Zahlen (Sonntags-Lauf). TikTok-Aufrufe aus Buffer-Statistik.",
- "wochen": [
-  {
-   "datum": "2026-11-01",
-   "woche": 3,
-   "instagram": {
-    "follower": 2,
-    "beitraege": 42,
-    "vorwoche_follower": null,
-    "beste": [
-     {
-      "thema": "Selbstwert",
-      "format": "Karussell",
-      "hook": "Affirmationen/Liste",
-      "likes": 6,
-      "kommentare": 4,
-      "link": "https://www.instagram.com/p/DfIHiV3FPhQ/"
-     },
-     {
-      "thema": "Trennung",
-      "format": "Karussell",
-      "hook": "Gefühl benennen",
-      "likes": 5,
-      "kommentare": 3,
-      "link": "https://www.instagram.com/p/DfC963JIPrD/"
-     }
-    ],
-    "schwaechste": {
-     "thema": "Motivation",
-     "format": "Reel",
-     "likes": 0,
-     "kommentare": 0
+  "hinweis": "Wöchentliche Zahlen (Sonntags-Lauf). TikTok-Aufrufe aus Buffer-Statistik.",
+  "wochen": [
+    {
+      "datum": "2026-11-01",
+      "woche": 3,
+      "instagram": {
+        "follower": 2,
+        "beitraege": 42,
+        "vorwoche_follower": null,
+        "beste": [
+          {
+            "thema": "Selbstwert",
+            "format": "Karussell",
+            "hook": "Affirmationen/Liste",
+            "likes": 6,
+            "kommentare": 4,
+            "link": "https://www.instagram.com/p/DfIHiV3FPhQ/"
+          },
+          {
+            "thema": "Trennung",
+            "format": "Karussell",
+            "hook": "Gefühl benennen",
+            "likes": 5,
+            "kommentare": 3,
+            "link": "https://www.instagram.com/p/DfC963JIPrD/"
+          }
+        ],
+        "schwaechste": {
+          "thema": "Motivation",
+          "format": "Reel",
+          "likes": 0,
+          "kommentare": 0
+        },
+        "folgerung": "Selbstwert und Trennung/Liebeskummer öfter, Motivation seltener. Ab jetzt nur Reels (Entscheid 31.10.)."
+      },
+      "tiktok": {
+        "konto": "@pinsel89",
+        "gesendet": 4,
+        "aufrufe_total": 0,
+        "likes": 0,
+        "kommentare": 0,
+        "videos": [
+          {
+            "id": "gt01_selbstsabotage",
+            "hook": "Widerspruch",
+            "aufrufe": 0
+          },
+          {
+            "id": "gt02_trennung",
+            "hook": "Gefühl benennen",
+            "aufrufe": 0
+          },
+          {
+            "id": "gt03_disziplin",
+            "hook": "Gegensatz",
+            "aufrufe": 0
+          },
+          {
+            "id": "gt04_selbstwert",
+            "hook": "Liste",
+            "aufrufe": 0
+          }
+        ],
+        "auffaellig": "Alle 4 gesendeten Videos zeigen in Buffer 0 Aufrufe (auch nach 1-4 Tagen). Entweder liefert Buffer die Zahlen nicht, oder die Videos sind auf TikTok nicht öffentlich/eingeschränkt. Sandro soll in der TikTok-App prüfen.",
+        "folgerung": "Noch keine Gewinner-Daten. Woche 3: 28 Videos, 4 pro Tag, viele Hook-Arten (Liste, Entweder-oder, Serie, Widerspruch, Frage) testen."
+      }
     },
-    "folgerung": "Selbstwert und Trennung/Liebeskummer öfter, Motivation seltener. Ab jetzt nur Reels (Entscheid 31.10.)."
-   },
-   "tiktok": {
-    "konto": "@pinsel89",
-    "gesendet": 4,
-    "aufrufe_total": 0,
-    "likes": 0,
-    "kommentare": 0,
-    "videos": [
-     {
-      "id": "gt01_selbstsabotage",
-      "hook": "Widerspruch",
-      "aufrufe": 0
-     },
-     {
-      "id": "gt02_trennung",
-      "hook": "Gefühl benennen",
-      "aufrufe": 0
-     },
-     {
-      "id": "gt03_disziplin",
-      "hook": "Gegensatz",
-      "aufrufe": 0
-     },
-     {
-      "id": "gt04_selbstwert",
-      "hook": "Liste",
-      "aufrufe": 0
-     }
-    ],
-    "auffaellig": "Alle 4 gesendeten Videos zeigen in Buffer 0 Aufrufe (auch nach 1-4 Tagen). Entweder liefert Buffer die Zahlen nicht, oder die Videos sind auf TikTok nicht öffentlich/eingeschränkt. Sandro soll in der TikTok-App prüfen.",
-    "folgerung": "Noch keine Gewinner-Daten. Woche 3: 28 Videos, 4 pro Tag, viele Hook-Arten (Liste, Entweder-oder, Serie, Widerspruch, Frage) testen."
-   }
-  },
-  {
-   "datum": "2026-11-08",
-   "woche": 4,
-   "instagram": {
-    "follower": 3,
-    "beitraege": 49,
-    "vorwoche_follower": 2,
-    "veraenderung": "+1",
-    "beste": [
-     {
-      "thema": "Schwere Zeiten",
-      "format": "Karussell",
-      "likes": 3,
-      "kommentare": 1,
-      "gespeichert": "nicht abrufbar",
-      "link": "https://www.instagram.com/p/DfU_ffBFBag/"
-     },
-     {
-      "thema": "Gut tun (Beziehungen)",
-      "format": "Karussell",
-      "likes": 2,
-      "kommentare": 1,
-      "gespeichert": "nicht abrufbar",
-      "link": "https://www.instagram.com/p/DfP15NOFe8F/"
-     }
-    ],
-    "schnitt_01_07_11": {
-     "karussell_likes": 2.0,
-     "reel_likes": 0.7
+    {
+      "datum": "2026-11-08",
+      "woche": 4,
+      "instagram": {
+        "follower": 3,
+        "beitraege": 49,
+        "vorwoche_follower": 2,
+        "veraenderung": "+1",
+        "beste": [
+          {
+            "thema": "Schwere Zeiten",
+            "format": "Karussell",
+            "likes": 3,
+            "kommentare": 1,
+            "gespeichert": "nicht abrufbar",
+            "link": "https://www.instagram.com/p/DfU_ffBFBag/"
+          },
+          {
+            "thema": "Gut tun (Beziehungen)",
+            "format": "Karussell",
+            "likes": 2,
+            "kommentare": 1,
+            "gespeichert": "nicht abrufbar",
+            "link": "https://www.instagram.com/p/DfP15NOFe8F/"
+          }
+        ],
+        "schnitt_01_07_11": {
+          "karussell_likes": 2.0,
+          "reel_likes": 0.7
+        },
+        "test_vorwoche": "Kein A/B-Test definiert (Woche 3 nur Reels, Serie Teil 1/3 läuft ab 09.11.). Beobachtung: Karussells (Ø 2 Likes) schlagen Reels (Ø 0,7) – bestätigt mehr Karussells.",
+        "test_diese_woche": "A = Checkliste («X Dinge, die …») vs. B = Fehler-Liste («X Fehler, die …»), je Karussell; Messung Gespeichert/Likes/Kommentare am 15. und 22.11.",
+        "selbstkritik": "Falsch war: Allerwelts-Motivation ohne Suchbegriff und ohne Produkt – 3 Wochen, 49 Beiträge, 3 Follower. Nicht messbar war bisher, wie oft gespeichert wird (Abfrage liefert keine Insights). Ändere: Thema Wohnungssuche Schweiz mit Suchbegriff in Folie 1 und Caption-Zeile 1, Serie «Wohnungs-Tipp Nr. X», 5 Karussells + 2 Reels, Fakten mit Gesetzesartikel/EDÖB belegt. Kein Verkaufshinweis, weil auf Payhip noch kein Wohnungs-Produkt sichtbar ist. Achtung: bis 15.11. laufen noch die alten Motivations-Reels (Woche 3), neue Strategie startet 16.11. Erste Bewertung am 22.11., Entscheid am 29.11.",
+        "folgerung": "Wechsel auf Wohnungs-Nische ab 16.11. Vergleich Karussell A vs. B ab nächstem Sonntag."
+      },
+      "tiktok": {
+        "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
+      }
     },
-    "test_vorwoche": "Kein A/B-Test definiert (Woche 3 nur Reels, Serie Teil 1/3 läuft ab 09.11.). Beobachtung: Karussells (Ø 2 Likes) schlagen Reels (Ø 0,7) – bestätigt mehr Karussells.",
-    "test_diese_woche": "A = Checkliste («X Dinge, die …») vs. B = Fehler-Liste («X Fehler, die …»), je Karussell; Messung Gespeichert/Likes/Kommentare am 15. und 22.11.",
-    "selbstkritik": "Falsch war: Allerwelts-Motivation ohne Suchbegriff und ohne Produkt – 3 Wochen, 49 Beiträge, 3 Follower. Nicht messbar war bisher, wie oft gespeichert wird (Abfrage liefert keine Insights). Ändere: Thema Wohnungssuche Schweiz mit Suchbegriff in Folie 1 und Caption-Zeile 1, Serie «Wohnungs-Tipp Nr. X», 5 Karussells + 2 Reels, Fakten mit Gesetzesartikel/EDÖB belegt. Kein Verkaufshinweis, weil auf Payhip noch kein Wohnungs-Produkt sichtbar ist. Achtung: bis 15.11. laufen noch die alten Motivations-Reels (Woche 3), neue Strategie startet 16.11. Erste Bewertung am 22.11., Entscheid am 29.11.",
-    "folgerung": "Wechsel auf Wohnungs-Nische ab 16.11. Vergleich Karussell A vs. B ab nächstem Sonntag."
-   },
-   "tiktok": {
-    "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
-   }
-  },
-  {
-   "datum": "2026-11-15",
-   "woche": 5,
-   "instagram": {
-    "follower": 3,
-    "beitraege": 58,
-    "vorwoche_follower": 3,
-    "veraenderung": "0",
-    "beste": [
-     {
-      "thema": "Selbstsabotage (Karussell)",
-      "format": "Karussell",
-      "likes": 2,
-      "kommentare": 1,
-      "gespeichert": "nicht abrufbar",
-      "link": "https://www.instagram.com/p/DffSp1AkSoS/"
-     },
-     {
-      "thema": "Loslassen",
-      "format": "Reel",
-      "likes": 2,
-      "kommentare": 0,
-      "gespeichert": "nicht abrufbar",
-      "link": "https://www.instagram.com/reel/Dfct0uLDC1g/"
-     }
-    ],
-    "woche_09_15_11": "9 Motivations-Reels (Woche 3 + Serie Tag 1–2): zusammen 4 Likes, 0 Kommentare, 0 neue Follower.",
-    "test_vorwoche": "Noch offen: Test A Checkliste vs. B Fehler-Liste (Woche 4) startet erst am 16.11. – noch keine Wohnungs-Beiträge veröffentlicht, daher weder bestätigt noch widerlegt. Auswertung am 22.11.",
-    "test_diese_woche": "Woche 6 (23.–29.11.): A = Stadt im Titel (Zürich/Bern/Basel) vs. B = ohne Stadt; alle als Checkliste, damit nur die Stadt den Unterschied macht.",
-    "payhip": "Kein Wohnungs-Produkt sichtbar (nur Google-Bewertungs-Vorlagen und Selbstsabotage-Workbook) → kein Verkaufshinweis.",
-    "selbstkritik": "Falsch war: Die Woche lief noch komplett mit Motivations-Reels – 0 Wachstum, wie erwartet. Reels schneiden weiter schwächer ab als Karussells. Zusätzlich läuft parallel bis 27.11. die Serie «14 Tage gegen Selbstsabotage» (12:07, am 13.11. in einer anderen Sitzung angelegt, wirbt fürs Workbook) – das vermischt das Profil-Thema. Ich ändere: Woche 6 wieder 5 Karussells + 2 Reels nur zur Wohnungssuche, sauberer A/B-Test (nur Stadt ja/nein), Quellen (EDÖB, Mieterverband, OR) auf den Folien. Gespeichert-Zahlen fehlen weiter (Abfrage liefert keine Insights).",
-    "folgerung": "Erste echte Messung der Wohnungs-Strategie am 22.11., Entscheid am 29.11."
-   },
-   "tiktok": {
-    "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
-   }
-  },
-  {
-   "datum": "2026-11-22",
-   "woche": 7,
-   "instagram": {
-    "follower": 3,
-    "beitraege": 70,
-    "vorwoche_follower": 3,
-    "veraenderung": "0 (seit 3 Wochen unverändert, trotz 70 Beiträgen)",
-    "beste": [
-     {
-      "thema": "Serie Tag 2 – Aufschieben",
-      "format": "Reel",
-      "likes": 2,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/reel/DfwosilBbww/"
-     },
-     {
-      "thema": "Serie Tag 8 – Grübeln",
-      "format": "Reel",
-      "likes": 1,
-      "kommentare": 1,
-      "link": "https://www.instagram.com/reel/DgAFdwptbL6/"
-     }
-    ],
-    "woche_16_22_11": "3 Wohnungs-Beiträge (16.–18.11.): 0 Likes, 0 Kommentare. Serie-Reels Tag 3–9: zusammen 4 Likes, 1 Kommentar. 0 neue Follower.",
-    "test_vorwoche": "A Checkliste vs. B Fehler-Liste: nicht auswertbar – Wohnungs-Inhalte am 18.11. gestoppt, B lief nie. Beide Wohnungs-Karussells 0 Likes.",
-    "test_diese_woche": "A = Problem-Hook (Du-Situation auf Folie 1: Nr. 3, 4, 7) vs. B = Lösungs-Hook (Zahl + Ergebnis: Nr. 1, 6). Gemessen an Likes+Kommentaren pro Karussell.",
-    "payhip": "Workbook «Raus aus der Selbstsabotage» (CHF 14) sichtbar → 1 Hinweis (Klartext Nr. 7, 29.11.).",
-    "selbstkritik": "Falsch war: zu viele Themenwechsel (Motivation → Wohnung → zurück) und 2 Beiträge pro Tag auf einem Konto ohne Reichweite. 70 Beiträge, 3 Follower: Mehr Beiträge allein bringen nichts, Instagram zeigt sie kaum jemandem. Ich ändere: ein klares Thema mit fester Serie «Klartext Nr. X», jeder Beitrag mit konkreter Übung. Ehrlicher Vorschlag an Sandro gemacht (siehe folgerung).",
-    "folgerung": "Kein messbares Wachstum nach 2 Wochen → Vorschlag: Woche 7 als letzter Test. Wenn bis 29.11. nicht mind. 10 Follower: Instagram-Posting auf 3 Karussells/Woche reduzieren und täglich 10 Min. selbst echte Kommentare bei grösseren Schweizer Konten zum Thema schreiben – oder das Konto ruhen lassen."
-   },
-   "tiktok": {
-    "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
-   }
-  },
-  {
-   "datum": "2026-11-29",
-   "woche": 8,
-   "instagram": {
-    "follower": 6,
-    "beitraege": 89,
-    "vorwoche_follower": 3,
-    "veraenderung": "+3 (erstes Wachstum seit Wochen)",
-    "beste": [
-     {
-      "thema": "Klartext Nr. 1 – 5 Sätze zum Nein sagen",
-      "format": "Karussell",
-      "likes": 2,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/p/DgF6nCAFAAX/"
-     },
-     {
-      "thema": "Serie Tag 10",
-      "format": "Reel",
-      "likes": 2,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/reel/DgHz6AazbI1/"
-     }
-    ],
-    "woche_23_29_11": "14 Beiträge: zusammen 7 Likes, 0 Kommentare, +3 Follower.",
-    "insights": "Reichweite, Weiterleitungen, Speicherungen, Wiedergabedauer: NICHT abrufbar – Schnittstelle meldet «(#10) Application does not have permission» (Zapier-App ohne Berechtigung instagram_manage_insights). Kennzahl Weiterleitungen/Reichweite daher nicht messbar; Ersatz: Likes+Kommentare.",
-    "test_vorwoche": "A Problem-Hook (Nr. 3, 4, 7: 1+0+0 Likes) vs. B Lösungs-Hook (Nr. 1, 6: 2+1 Likes) → B knapp besser (Ø 1,5 vs. 0,3), sehr kleine Zahlen.",
-    "test_diese_woche": "Reels: A = Serie «Schweizer Selbstsabotage Nr. X» (Schweizer Situation) vs. B = POV-Format ohne Schweiz-Bezug. Je 2 Reels, je 1 davon als Probe-Reel.",
-    "probe_reels": "Instagram-Schnittstelle unterstützt Probe-Reels (trial_params, graduation_strategy MANUAL/SS_PERFORMANCE, laut developers.facebook.com IG User Media). Gepostet wird aber über Buffer: buffer_queue.py prüft jetzt automatisch, ob Buffer ein Probe-Feld kennt; sonst normales Reel.",
-    "musik_karussell": "Über Buffer/Schnittstelle keine Musik für Karussells möglich.",
-    "payhip": "Workbook «Raus aus der Selbstsabotage» (CHF 14) sichtbar → 1 Hinweis (w8_07, 06.12.).",
-    "selbstkritik": "Falsch war: Die Spruch-/Tipp-Karten waren belehrend und austauschbar; 2 Beiträge pro Tag haben nichts gebracht. Kennzahlen zur Weiterleitung fehlen mir, ich steuere also halb blind. Ich ändere: nur noch 1 Beitrag/Tag, 4 kurze Reels (7,6 s, 4 Bildschirme) + 3 Karussells, alles wiedererkennbare Alltagsszenen (Büro, Steuererklärung, Kellner, Samstag) mit «POV»/«Sag mir, dass du …»/«Wenn du …» statt Ratschlägen. Neue Serie «Schweizer Selbstsabotage Nr. X». Das Design ist noch das alte – nächste Woche Schrift im Reel grösser testen.",
-    "buffer_problem": "29.11.: Buffer meldet «Access token is not valid» (401) – Woche 8 konnte NICHT eingeplant werden. Sandro muss den Buffer-Schlüssel erneuern (Secret BUFFER_API_KEY). Probe-Reels: Buffer kennt das Feld trialReelGraduationStrategy, Skript setzt es automatisch."
-   },
-   "tiktok": {
-    "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
-   }
-  },
-  {
-   "datum": "2026-12-06",
-   "woche": 9,
-   "instagram": {
-    "follower": 6,
-    "beitraege": 99,
-    "vorwoche_follower": 6,
-    "veraenderung": "±0",
-    "woche_30_11_05_12": "6 Beiträge (4 Reels, 2 Karussells): zusammen 1 Like, 0 Kommentare, 0 neue Follower.",
-    "pro_beitrag": [
-     {
-      "id": "w8_01_reel_passtscho",
-      "likes": 1,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/reel/DgX8XG9PNOi/"
-     },
-     {
-      "id": "w8_02_aufschieben",
-      "likes": 0,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/p/DgahEWblRmK/"
-     },
-     {
-      "id": "w8_03_reel_nachricht",
-      "likes": 0,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/reel/DgdF3cZTA51/"
-     },
-     {
-      "id": "w8_04_neinsagen_buero",
-      "likes": 0,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/p/DgfqtTHDYLH/"
-     },
-     {
-      "id": "w8_05_reel_kompliment",
-      "likes": 0,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/reel/DgiPa9As1sU/"
-     },
-     {
-      "id": "w8_06_reel_samstag",
-      "likes": 0,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/reel/Dgk0NaEgUZB/"
-     }
-    ],
-    "reichweite_shares_saved_watchtime": "NICHT abrufbar – erneut «(#10) Application does not have permission» (Zapier-Instagram-Verbindung ohne Statistik-Berechtigung). Kennzahl Weiterleitungen/Reichweite nicht messbar.",
-    "beste": [
-     {
-      "thema": "Schweizer Selbstsabotage Nr. 1 – «Passt scho»",
-      "format": "Reel",
-      "likes": 1,
-      "link": "https://www.instagram.com/reel/DgX8XG9PNOi/"
-     }
-    ],
-    "test_vorwoche": "A Serie «Schweizer Selbstsabotage» (Nr. 1, 2: 1+0 Likes) vs. B POV ohne Schweiz (0+0) → A minimal besser, aber nicht aussagekräftig. Serie wird Standard für alle Reels.",
-    "test_diese_woche": "Reels-Design: A = hell, sehr grosse fette Schrift (w9_01, w9_05) vs. B = bisheriges dunkles Serifen-Design (w9_03, w9_06). Inhalt bei allen gleich: Serie Nr. 3–6.",
-    "probe_reels": "w9_01 (A) und w9_03 (B) mit trial:true. Wirkt nur, wenn über Buffer gepostet wird – Buffer-Schlüssel ist aber ungültig.",
-    "payhip": "Workbook (CHF 14) sichtbar → Hinweis in w9_07 (13.12.).",
-    "buffer_problem": "Buffer-Schlüssel seit 29.11. ungültig (HTTP 401, 28 von 30 Läufen fehlgeschlagen). Gepostet hat nur die Reserve über Zapier – vermutlich ohne Probe-Reel-Funktion.",
-    "selbstkritik": "Falsch war: Woche 8 hatte praktisch keine Reichweite (1 Like auf 6 Beiträge). Das dunkle, elegante Design mit kleiner Schrift stoppt beim Scrollen niemanden, und die Hooks waren zu abstrakt («Selbstsabotage auf Schweizerisch»). Ich steuere weiterhin blind, weil Reichweite/Weiterleitungen fehlen. Ich ändere: helles Design mit sehr grosser Schrift als Test, Serie in Mundart-Sätzen («Mal luege», «nach de Feiertäg», «es isch scho guet so»), saisonale Themen (Weihnachten/Feiertage), konkrete Szene schon auf dem ersten Bildschirm. Wichtigster Hebel ausserhalb meiner Reichweite: Statistik-Berechtigung und Buffer-Schlüssel."
-   },
-   "tiktok": {
-    "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
-   }
-  },
-  {
-   "datum": "2026-12-13",
-   "woche": 10,
-   "instagram": {
-    "follower": 6,
-    "beitraege": 108,
-    "vorwoche_follower": 6,
-    "veraenderung": "±0",
-    "woche_07_12_13_12": "5 Beiträge veröffentlicht (3 Reels, 2 Karussells): zusammen 0 Likes, 0 Kommentare, 0 neue Follower. w9_06 (12.12.) wurde nicht gepostet (Reserve gescheitert), w9_07 steht für heute 18:27 an.",
-    "pro_beitrag": [
-     {
-      "id": "w9_01_reel_apero",
-      "likes": 0,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/reel/Dgp9yltxcqd/"
-     },
-     {
-      "id": "w9_02_ueberdenken",
-      "likes": 0,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/p/DgsinOfjQ8Z/"
-     },
-     {
-      "id": "w9_03_reel_feiertaeg",
-      "likes": 0,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/reel/DgvHX6iuA8I/"
-     },
-     {
-      "id": "w9_04_grenzen_feiertage",
-      "likes": 0,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/p/DgxsKDqF4oR/"
-     },
-     {
-      "id": "w9_05_reel_lohn",
-      "likes": 0,
-      "kommentare": 0,
-      "link": "https://www.instagram.com/reel/Dg0RDBDB2HX/"
-     }
-    ],
-    "reichweite_shares_saved_watchtime": "NICHT abrufbar – Insights-Aufruf für w9_05 erneut «(#10) Application does not have permission». Kennzahl Weiterleitungen/Reichweite weiterhin nicht messbar.",
-    "beste": [
-     {
-      "thema": "Selbstsabotage-Sätze (Vorwoche, w8_07)",
-      "format": "Karussell",
-      "likes": 1,
-      "link": "https://www.instagram.com/p/DgnZBhHjPTf/"
-     }
-    ],
-    "test_vorwoche": "A helles Design (w9_01, w9_05: 0+0 Likes) vs. B dunkles Design (w9_03: 0 Likes; w9_06 nicht gepostet) → kein Gewinner messbar. Hell bleibt Standard, weil auf dem Handy besser lesbar.",
-    "test_diese_woche": "Reel-Länge: A = 2 Bildschirme (~5,4 s, Schleife: w10_01, w10_05) vs. B = 4 Bildschirme (~8,4 s, kleine Geschichte: w10_03, w10_06). Alle hell, Serie Nr. 7–10.",
-    "probe_reels": "w10_01 und w10_03 mit trial:true – wirkt nur über Buffer; Buffer-Schlüssel ist weiterhin ungültig, die Reserve postet ohne Probe-Funktion. Sandro kann ein Reel in der App als «Probe» veröffentlichen.",
-    "payhip": "Workbook (CHF 14) sichtbar → Hinweis in w10_04 (17.12.).",
-    "buffer_problem": "Buffer-Schlüssel seit 29.11. ungültig (HTTP 401), auch heute 06:28 UTC. Alle Läufe «Buffer einplanen» schlagen fehl.",
-    "selbstkritik": "Falsch war: Ich habe zwei Wochen lang das Design getestet, obwohl die Beiträge offenbar fast niemandem gezeigt werden (0 Likes auf 5 Beiträge, auch keine Zufallslikes). Bei null Reichweite misst ein A/B-Test nichts. Das Problem liegt eher in der Verteilung (Reserve-Posting über Zapier, keine Probe-Reels, keine Interaktion vom Konto selbst) als im Design. Ich ändere: kürzere Reels mit Schleife (Wiedergabedauer zählt), saisonale Weihnachts-Szenen, die man Kolleginnen weiterleitet; und ich sage Sandro klar, dass ohne Buffer-Schlüssel, Statistik-Berechtigung und 1–2 Probe-Reels von Hand kein Wachstum messbar oder wahrscheinlich ist."
-   },
-   "tiktok": {
-    "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
-   }
-  },
-  {
-   "datum": "2026-12-20",
-   "woche": 11,
-   "instagram": {
-    "follower": 6,
-    "beitraege": 121,
-    "vorwoche_follower": 6,
-    "veraenderung": "±0",
-    "woche_14_12_20_12": "6 Beiträge veröffentlicht (3 Reels, 3 Karussells): zusammen 0 Likes, 0 Kommentare, 0 neue Follower. Alle Beiträge erscheinen 1 Tag später als geplant (Reserve postet den Vortag nach), w10_06 und w10_07 stehen noch aus.",
-    "pro_beitrag": [
-     {
-      "id": "w9_07_sonntagabend",
-      "likes": 0,
-      "kommentare": 0,
-      "gepostet": "14.12.",
-      "link": "https://www.instagram.com/p/Dg7_YvMDId8/"
-     },
-     {
-      "id": "w10_01_reel_geschenke",
-      "likes": 0,
-      "kommentare": 0,
-      "gepostet": "15.12.",
-      "link": "https://www.instagram.com/reel/Dg-kI5kO8IF/"
-     },
-     {
-      "id": "w10_02_weihnachtsessen",
-      "likes": 0,
-      "kommentare": 0,
-      "gepostet": "16.12.",
-      "link": "https://www.instagram.com/p/DhBI9KPF6bf/"
-     },
-     {
-      "id": "w10_03_reel_wichteln",
-      "likes": 0,
-      "kommentare": 0,
-      "gepostet": "17.12.",
-      "link": "https://www.instagram.com/reel/DhDtxcBBY4G/"
-     },
-     {
-      "id": "w10_04_jahresende",
-      "likes": 0,
-      "kommentare": 0,
-      "gepostet": "18.12.",
-      "link": "https://www.instagram.com/p/DhGSjPzDeWs/"
-     },
-     {
-      "id": "w10_05_reel_ferien",
-      "likes": 0,
-      "kommentare": 0,
-      "gepostet": "19.12.",
-      "link": "https://www.instagram.com/reel/DhI3Vdqtf6e/"
-     }
-    ],
-    "reichweite_shares_saved_watchtime": "NICHT abrufbar – Aufruf mit insights.metric(reach,shares,saved) erneut «(#10) Application does not have permission for this action». Kennzahl Weiterleitungen/Reichweite nicht messbar (4. Woche in Folge).",
-    "beste": [
-     {
-      "thema": "Selbstsabotage-Sätze (w8_07, 06.12.)",
-      "format": "Karussell",
-      "likes": 1,
-      "link": "https://www.instagram.com/p/DgnZBhHjPTf/"
-     }
-    ],
-    "test_vorwoche": "Reel-Länge A 2 Bildschirme (w10_01, w10_05: 0+0 Likes) vs. B 4 Bildschirme (w10_03: 0 Likes, w10_06 noch nicht gepostet) → kein Gewinner messbar. Neuer Standard als Mitte: 3 Bildschirme (~7,6 s).",
-    "test_diese_woche": "Sprache des ersten Bildschirms: A = Mundart-Hook (w11_01 «Nimmsch no chli Gratin?», w11_05 «Das wär doch nöd nötig gsi!») vs. B = Hochdeutsch-Hook mit Suchwort (w11_03 Überdenken, w11_06 Aufschieben). Hochdeutsch ist für die Instagram-Suche besser lesbar, Mundart wiedererkennbarer.",
-    "probe_reels": "w11_01 und w11_03 mit trial:true – wirkt nur über Buffer; Buffer-Schlüssel weiterhin ungültig (HTTP 401, auch 20.12. 12:38 UTC). Sandro kann ein Reel in der App als «Probe» veröffentlichen.",
-    "payhip": "Workbook «Raus aus der Selbstsabotage» (CHF 14) sichtbar → Hinweis in w11_07 (27.12.).",
-    "buffer_problem": "Buffer-Schlüssel seit 29.11. ungültig (HTTP 401). Folge: Reserve postet jeweils einen Tag zu spät.",
-    "selbstkritik": "Falsch war: Ich habe die dritte Woche in Folge einen A/B-Test gemacht, obwohl bei 0 Likes auf allen Beiträgen nichts messbar ist – und ich habe nicht bemerkt, dass alle Beiträge seit dem 12.12. einen Tag zu spät erscheinen (Weihnachtsthemen kommen so teils verspätet). Ich ändere: Reels auf 3 Bildschirme vereinheitlicht, Themen genau auf die Feiertage gelegt (Familienfeste, Geschenke, «zwischen den Jahren»), Test jetzt zur Sprache des Hooks (Suchbarkeit). Ehrlich: Ohne Buffer-Schlüssel und Statistik-Berechtigung steuere ich weiter blind; ein von Hand veröffentlichtes Probe-Reel wäre der grösste Hebel, den Sandro in 2 Minuten selbst ziehen kann."
-   },
-   "tiktok": {
-    "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
-   }
-  }
- ]
+    {
+      "datum": "2026-11-15",
+      "woche": 5,
+      "instagram": {
+        "follower": 3,
+        "beitraege": 58,
+        "vorwoche_follower": 3,
+        "veraenderung": "0",
+        "beste": [
+          {
+            "thema": "Selbstsabotage (Karussell)",
+            "format": "Karussell",
+            "likes": 2,
+            "kommentare": 1,
+            "gespeichert": "nicht abrufbar",
+            "link": "https://www.instagram.com/p/DffSp1AkSoS/"
+          },
+          {
+            "thema": "Loslassen",
+            "format": "Reel",
+            "likes": 2,
+            "kommentare": 0,
+            "gespeichert": "nicht abrufbar",
+            "link": "https://www.instagram.com/reel/Dfct0uLDC1g/"
+          }
+        ],
+        "woche_09_15_11": "9 Motivations-Reels (Woche 3 + Serie Tag 1–2): zusammen 4 Likes, 0 Kommentare, 0 neue Follower.",
+        "test_vorwoche": "Noch offen: Test A Checkliste vs. B Fehler-Liste (Woche 4) startet erst am 16.11. – noch keine Wohnungs-Beiträge veröffentlicht, daher weder bestätigt noch widerlegt. Auswertung am 22.11.",
+        "test_diese_woche": "Woche 6 (23.–29.11.): A = Stadt im Titel (Zürich/Bern/Basel) vs. B = ohne Stadt; alle als Checkliste, damit nur die Stadt den Unterschied macht.",
+        "payhip": "Kein Wohnungs-Produkt sichtbar (nur Google-Bewertungs-Vorlagen und Selbstsabotage-Workbook) → kein Verkaufshinweis.",
+        "selbstkritik": "Falsch war: Die Woche lief noch komplett mit Motivations-Reels – 0 Wachstum, wie erwartet. Reels schneiden weiter schwächer ab als Karussells. Zusätzlich läuft parallel bis 27.11. die Serie «14 Tage gegen Selbstsabotage» (12:07, am 13.11. in einer anderen Sitzung angelegt, wirbt fürs Workbook) – das vermischt das Profil-Thema. Ich ändere: Woche 6 wieder 5 Karussells + 2 Reels nur zur Wohnungssuche, sauberer A/B-Test (nur Stadt ja/nein), Quellen (EDÖB, Mieterverband, OR) auf den Folien. Gespeichert-Zahlen fehlen weiter (Abfrage liefert keine Insights).",
+        "folgerung": "Erste echte Messung der Wohnungs-Strategie am 22.11., Entscheid am 29.11."
+      },
+      "tiktok": {
+        "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
+      }
+    },
+    {
+      "datum": "2026-11-22",
+      "woche": 7,
+      "instagram": {
+        "follower": 3,
+        "beitraege": 70,
+        "vorwoche_follower": 3,
+        "veraenderung": "0 (seit 3 Wochen unverändert, trotz 70 Beiträgen)",
+        "beste": [
+          {
+            "thema": "Serie Tag 2 – Aufschieben",
+            "format": "Reel",
+            "likes": 2,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/reel/DfwosilBbww/"
+          },
+          {
+            "thema": "Serie Tag 8 – Grübeln",
+            "format": "Reel",
+            "likes": 1,
+            "kommentare": 1,
+            "link": "https://www.instagram.com/reel/DgAFdwptbL6/"
+          }
+        ],
+        "woche_16_22_11": "3 Wohnungs-Beiträge (16.–18.11.): 0 Likes, 0 Kommentare. Serie-Reels Tag 3–9: zusammen 4 Likes, 1 Kommentar. 0 neue Follower.",
+        "test_vorwoche": "A Checkliste vs. B Fehler-Liste: nicht auswertbar – Wohnungs-Inhalte am 18.11. gestoppt, B lief nie. Beide Wohnungs-Karussells 0 Likes.",
+        "test_diese_woche": "A = Problem-Hook (Du-Situation auf Folie 1: Nr. 3, 4, 7) vs. B = Lösungs-Hook (Zahl + Ergebnis: Nr. 1, 6). Gemessen an Likes+Kommentaren pro Karussell.",
+        "payhip": "Workbook «Raus aus der Selbstsabotage» (CHF 14) sichtbar → 1 Hinweis (Klartext Nr. 7, 29.11.).",
+        "selbstkritik": "Falsch war: zu viele Themenwechsel (Motivation → Wohnung → zurück) und 2 Beiträge pro Tag auf einem Konto ohne Reichweite. 70 Beiträge, 3 Follower: Mehr Beiträge allein bringen nichts, Instagram zeigt sie kaum jemandem. Ich ändere: ein klares Thema mit fester Serie «Klartext Nr. X», jeder Beitrag mit konkreter Übung. Ehrlicher Vorschlag an Sandro gemacht (siehe folgerung).",
+        "folgerung": "Kein messbares Wachstum nach 2 Wochen → Vorschlag: Woche 7 als letzter Test. Wenn bis 29.11. nicht mind. 10 Follower: Instagram-Posting auf 3 Karussells/Woche reduzieren und täglich 10 Min. selbst echte Kommentare bei grösseren Schweizer Konten zum Thema schreiben – oder das Konto ruhen lassen."
+      },
+      "tiktok": {
+        "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
+      }
+    },
+    {
+      "datum": "2026-11-29",
+      "woche": 8,
+      "instagram": {
+        "follower": 6,
+        "beitraege": 89,
+        "vorwoche_follower": 3,
+        "veraenderung": "+3 (erstes Wachstum seit Wochen)",
+        "beste": [
+          {
+            "thema": "Klartext Nr. 1 – 5 Sätze zum Nein sagen",
+            "format": "Karussell",
+            "likes": 2,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/p/DgF6nCAFAAX/"
+          },
+          {
+            "thema": "Serie Tag 10",
+            "format": "Reel",
+            "likes": 2,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/reel/DgHz6AazbI1/"
+          }
+        ],
+        "woche_23_29_11": "14 Beiträge: zusammen 7 Likes, 0 Kommentare, +3 Follower.",
+        "insights": "Reichweite, Weiterleitungen, Speicherungen, Wiedergabedauer: NICHT abrufbar – Schnittstelle meldet «(#10) Application does not have permission» (Zapier-App ohne Berechtigung instagram_manage_insights). Kennzahl Weiterleitungen/Reichweite daher nicht messbar; Ersatz: Likes+Kommentare.",
+        "test_vorwoche": "A Problem-Hook (Nr. 3, 4, 7: 1+0+0 Likes) vs. B Lösungs-Hook (Nr. 1, 6: 2+1 Likes) → B knapp besser (Ø 1,5 vs. 0,3), sehr kleine Zahlen.",
+        "test_diese_woche": "Reels: A = Serie «Schweizer Selbstsabotage Nr. X» (Schweizer Situation) vs. B = POV-Format ohne Schweiz-Bezug. Je 2 Reels, je 1 davon als Probe-Reel.",
+        "probe_reels": "Instagram-Schnittstelle unterstützt Probe-Reels (trial_params, graduation_strategy MANUAL/SS_PERFORMANCE, laut developers.facebook.com IG User Media). Gepostet wird aber über Buffer: buffer_queue.py prüft jetzt automatisch, ob Buffer ein Probe-Feld kennt; sonst normales Reel.",
+        "musik_karussell": "Über Buffer/Schnittstelle keine Musik für Karussells möglich.",
+        "payhip": "Workbook «Raus aus der Selbstsabotage» (CHF 14) sichtbar → 1 Hinweis (w8_07, 06.12.).",
+        "selbstkritik": "Falsch war: Die Spruch-/Tipp-Karten waren belehrend und austauschbar; 2 Beiträge pro Tag haben nichts gebracht. Kennzahlen zur Weiterleitung fehlen mir, ich steuere also halb blind. Ich ändere: nur noch 1 Beitrag/Tag, 4 kurze Reels (7,6 s, 4 Bildschirme) + 3 Karussells, alles wiedererkennbare Alltagsszenen (Büro, Steuererklärung, Kellner, Samstag) mit «POV»/«Sag mir, dass du …»/«Wenn du …» statt Ratschlägen. Neue Serie «Schweizer Selbstsabotage Nr. X». Das Design ist noch das alte – nächste Woche Schrift im Reel grösser testen.",
+        "buffer_problem": "29.11.: Buffer meldet «Access token is not valid» (401) – Woche 8 konnte NICHT eingeplant werden. Sandro muss den Buffer-Schlüssel erneuern (Secret BUFFER_API_KEY). Probe-Reels: Buffer kennt das Feld trialReelGraduationStrategy, Skript setzt es automatisch."
+      },
+      "tiktok": {
+        "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
+      }
+    },
+    {
+      "datum": "2026-12-06",
+      "woche": 9,
+      "instagram": {
+        "follower": 6,
+        "beitraege": 99,
+        "vorwoche_follower": 6,
+        "veraenderung": "±0",
+        "woche_30_11_05_12": "6 Beiträge (4 Reels, 2 Karussells): zusammen 1 Like, 0 Kommentare, 0 neue Follower.",
+        "pro_beitrag": [
+          {
+            "id": "w8_01_reel_passtscho",
+            "likes": 1,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/reel/DgX8XG9PNOi/"
+          },
+          {
+            "id": "w8_02_aufschieben",
+            "likes": 0,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/p/DgahEWblRmK/"
+          },
+          {
+            "id": "w8_03_reel_nachricht",
+            "likes": 0,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/reel/DgdF3cZTA51/"
+          },
+          {
+            "id": "w8_04_neinsagen_buero",
+            "likes": 0,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/p/DgfqtTHDYLH/"
+          },
+          {
+            "id": "w8_05_reel_kompliment",
+            "likes": 0,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/reel/DgiPa9As1sU/"
+          },
+          {
+            "id": "w8_06_reel_samstag",
+            "likes": 0,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/reel/Dgk0NaEgUZB/"
+          }
+        ],
+        "reichweite_shares_saved_watchtime": "NICHT abrufbar – erneut «(#10) Application does not have permission» (Zapier-Instagram-Verbindung ohne Statistik-Berechtigung). Kennzahl Weiterleitungen/Reichweite nicht messbar.",
+        "beste": [
+          {
+            "thema": "Schweizer Selbstsabotage Nr. 1 – «Passt scho»",
+            "format": "Reel",
+            "likes": 1,
+            "link": "https://www.instagram.com/reel/DgX8XG9PNOi/"
+          }
+        ],
+        "test_vorwoche": "A Serie «Schweizer Selbstsabotage» (Nr. 1, 2: 1+0 Likes) vs. B POV ohne Schweiz (0+0) → A minimal besser, aber nicht aussagekräftig. Serie wird Standard für alle Reels.",
+        "test_diese_woche": "Reels-Design: A = hell, sehr grosse fette Schrift (w9_01, w9_05) vs. B = bisheriges dunkles Serifen-Design (w9_03, w9_06). Inhalt bei allen gleich: Serie Nr. 3–6.",
+        "probe_reels": "w9_01 (A) und w9_03 (B) mit trial:true. Wirkt nur, wenn über Buffer gepostet wird – Buffer-Schlüssel ist aber ungültig.",
+        "payhip": "Workbook (CHF 14) sichtbar → Hinweis in w9_07 (13.12.).",
+        "buffer_problem": "Buffer-Schlüssel seit 29.11. ungültig (HTTP 401, 28 von 30 Läufen fehlgeschlagen). Gepostet hat nur die Reserve über Zapier – vermutlich ohne Probe-Reel-Funktion.",
+        "selbstkritik": "Falsch war: Woche 8 hatte praktisch keine Reichweite (1 Like auf 6 Beiträge). Das dunkle, elegante Design mit kleiner Schrift stoppt beim Scrollen niemanden, und die Hooks waren zu abstrakt («Selbstsabotage auf Schweizerisch»). Ich steuere weiterhin blind, weil Reichweite/Weiterleitungen fehlen. Ich ändere: helles Design mit sehr grosser Schrift als Test, Serie in Mundart-Sätzen («Mal luege», «nach de Feiertäg», «es isch scho guet so»), saisonale Themen (Weihnachten/Feiertage), konkrete Szene schon auf dem ersten Bildschirm. Wichtigster Hebel ausserhalb meiner Reichweite: Statistik-Berechtigung und Buffer-Schlüssel."
+      },
+      "tiktok": {
+        "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
+      }
+    },
+    {
+      "datum": "2026-12-13",
+      "woche": 10,
+      "instagram": {
+        "follower": 6,
+        "beitraege": 108,
+        "vorwoche_follower": 6,
+        "veraenderung": "±0",
+        "woche_07_12_13_12": "5 Beiträge veröffentlicht (3 Reels, 2 Karussells): zusammen 0 Likes, 0 Kommentare, 0 neue Follower. w9_06 (12.12.) wurde nicht gepostet (Reserve gescheitert), w9_07 steht für heute 18:27 an.",
+        "pro_beitrag": [
+          {
+            "id": "w9_01_reel_apero",
+            "likes": 0,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/reel/Dgp9yltxcqd/"
+          },
+          {
+            "id": "w9_02_ueberdenken",
+            "likes": 0,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/p/DgsinOfjQ8Z/"
+          },
+          {
+            "id": "w9_03_reel_feiertaeg",
+            "likes": 0,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/reel/DgvHX6iuA8I/"
+          },
+          {
+            "id": "w9_04_grenzen_feiertage",
+            "likes": 0,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/p/DgxsKDqF4oR/"
+          },
+          {
+            "id": "w9_05_reel_lohn",
+            "likes": 0,
+            "kommentare": 0,
+            "link": "https://www.instagram.com/reel/Dg0RDBDB2HX/"
+          }
+        ],
+        "reichweite_shares_saved_watchtime": "NICHT abrufbar – Insights-Aufruf für w9_05 erneut «(#10) Application does not have permission». Kennzahl Weiterleitungen/Reichweite weiterhin nicht messbar.",
+        "beste": [
+          {
+            "thema": "Selbstsabotage-Sätze (Vorwoche, w8_07)",
+            "format": "Karussell",
+            "likes": 1,
+            "link": "https://www.instagram.com/p/DgnZBhHjPTf/"
+          }
+        ],
+        "test_vorwoche": "A helles Design (w9_01, w9_05: 0+0 Likes) vs. B dunkles Design (w9_03: 0 Likes; w9_06 nicht gepostet) → kein Gewinner messbar. Hell bleibt Standard, weil auf dem Handy besser lesbar.",
+        "test_diese_woche": "Reel-Länge: A = 2 Bildschirme (~5,4 s, Schleife: w10_01, w10_05) vs. B = 4 Bildschirme (~8,4 s, kleine Geschichte: w10_03, w10_06). Alle hell, Serie Nr. 7–10.",
+        "probe_reels": "w10_01 und w10_03 mit trial:true – wirkt nur über Buffer; Buffer-Schlüssel ist weiterhin ungültig, die Reserve postet ohne Probe-Funktion. Sandro kann ein Reel in der App als «Probe» veröffentlichen.",
+        "payhip": "Workbook (CHF 14) sichtbar → Hinweis in w10_04 (17.12.).",
+        "buffer_problem": "Buffer-Schlüssel seit 29.11. ungültig (HTTP 401), auch heute 06:28 UTC. Alle Läufe «Buffer einplanen» schlagen fehl.",
+        "selbstkritik": "Falsch war: Ich habe zwei Wochen lang das Design getestet, obwohl die Beiträge offenbar fast niemandem gezeigt werden (0 Likes auf 5 Beiträge, auch keine Zufallslikes). Bei null Reichweite misst ein A/B-Test nichts. Das Problem liegt eher in der Verteilung (Reserve-Posting über Zapier, keine Probe-Reels, keine Interaktion vom Konto selbst) als im Design. Ich ändere: kürzere Reels mit Schleife (Wiedergabedauer zählt), saisonale Weihnachts-Szenen, die man Kolleginnen weiterleitet; und ich sage Sandro klar, dass ohne Buffer-Schlüssel, Statistik-Berechtigung und 1–2 Probe-Reels von Hand kein Wachstum messbar oder wahrscheinlich ist."
+      },
+      "tiktok": {
+        "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
+      }
+    },
+    {
+      "datum": "2026-12-20",
+      "woche": 11,
+      "instagram": {
+        "follower": 6,
+        "beitraege": 121,
+        "vorwoche_follower": 6,
+        "veraenderung": "±0",
+        "woche_14_12_20_12": "6 Beiträge veröffentlicht (3 Reels, 3 Karussells): zusammen 0 Likes, 0 Kommentare, 0 neue Follower. Alle Beiträge erscheinen 1 Tag später als geplant (Reserve postet den Vortag nach), w10_06 und w10_07 stehen noch aus.",
+        "pro_beitrag": [
+          {
+            "id": "w9_07_sonntagabend",
+            "likes": 0,
+            "kommentare": 0,
+            "gepostet": "14.12.",
+            "link": "https://www.instagram.com/p/Dg7_YvMDId8/"
+          },
+          {
+            "id": "w10_01_reel_geschenke",
+            "likes": 0,
+            "kommentare": 0,
+            "gepostet": "15.12.",
+            "link": "https://www.instagram.com/reel/Dg-kI5kO8IF/"
+          },
+          {
+            "id": "w10_02_weihnachtsessen",
+            "likes": 0,
+            "kommentare": 0,
+            "gepostet": "16.12.",
+            "link": "https://www.instagram.com/p/DhBI9KPF6bf/"
+          },
+          {
+            "id": "w10_03_reel_wichteln",
+            "likes": 0,
+            "kommentare": 0,
+            "gepostet": "17.12.",
+            "link": "https://www.instagram.com/reel/DhDtxcBBY4G/"
+          },
+          {
+            "id": "w10_04_jahresende",
+            "likes": 0,
+            "kommentare": 0,
+            "gepostet": "18.12.",
+            "link": "https://www.instagram.com/p/DhGSjPzDeWs/"
+          },
+          {
+            "id": "w10_05_reel_ferien",
+            "likes": 0,
+            "kommentare": 0,
+            "gepostet": "19.12.",
+            "link": "https://www.instagram.com/reel/DhI3Vdqtf6e/"
+          }
+        ],
+        "reichweite_shares_saved_watchtime": "NICHT abrufbar – Aufruf mit insights.metric(reach,shares,saved) erneut «(#10) Application does not have permission for this action». Kennzahl Weiterleitungen/Reichweite nicht messbar (4. Woche in Folge).",
+        "beste": [
+          {
+            "thema": "Selbstsabotage-Sätze (w8_07, 06.12.)",
+            "format": "Karussell",
+            "likes": 1,
+            "link": "https://www.instagram.com/p/DgnZBhHjPTf/"
+          }
+        ],
+        "test_vorwoche": "Reel-Länge A 2 Bildschirme (w10_01, w10_05: 0+0 Likes) vs. B 4 Bildschirme (w10_03: 0 Likes, w10_06 noch nicht gepostet) → kein Gewinner messbar. Neuer Standard als Mitte: 3 Bildschirme (~7,6 s).",
+        "test_diese_woche": "Sprache des ersten Bildschirms: A = Mundart-Hook (w11_01 «Nimmsch no chli Gratin?», w11_05 «Das wär doch nöd nötig gsi!») vs. B = Hochdeutsch-Hook mit Suchwort (w11_03 Überdenken, w11_06 Aufschieben). Hochdeutsch ist für die Instagram-Suche besser lesbar, Mundart wiedererkennbarer.",
+        "probe_reels": "w11_01 und w11_03 mit trial:true – wirkt nur über Buffer; Buffer-Schlüssel weiterhin ungültig (HTTP 401, auch 20.12. 12:38 UTC). Sandro kann ein Reel in der App als «Probe» veröffentlichen.",
+        "payhip": "Workbook «Raus aus der Selbstsabotage» (CHF 14) sichtbar → Hinweis in w11_07 (27.12.).",
+        "buffer_problem": "Buffer-Schlüssel seit 29.11. ungültig (HTTP 401). Folge: Reserve postet jeweils einen Tag zu spät.",
+        "selbstkritik": "Falsch war: Ich habe die dritte Woche in Folge einen A/B-Test gemacht, obwohl bei 0 Likes auf allen Beiträgen nichts messbar ist – und ich habe nicht bemerkt, dass alle Beiträge seit dem 12.12. einen Tag zu spät erscheinen (Weihnachtsthemen kommen so teils verspätet). Ich ändere: Reels auf 3 Bildschirme vereinheitlicht, Themen genau auf die Feiertage gelegt (Familienfeste, Geschenke, «zwischen den Jahren»), Test jetzt zur Sprache des Hooks (Suchbarkeit). Ehrlich: Ohne Buffer-Schlüssel und Statistik-Berechtigung steuere ich weiter blind; ein von Hand veröffentlichtes Probe-Reel wäre der grösste Hebel, den Sandro in 2 Minuten selbst ziehen kann."
+      },
+      "tiktok": {
+        "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
+      }
+    },
+    {
+      "datum": "2026-12-27",
+      "woche": 12,
+      "instagram": {
+        "follower": 6,
+        "beitraege": 130,
+        "vorwoche_follower": 6,
+        "veraenderung": "±0",
+        "woche_21_12_27_12": "7 Beiträge veröffentlicht (4 Reels, 3 Karussells, alle über die Reserve, je 1 Tag zu spät): zusammen 0 Likes, 0 Kommentare, 0 neue Follower.",
+        "pro_beitrag": [
+          {
+            "id": "w10_06_reel_januar",
+            "likes": 0,
+            "kommentare": 0,
+            "gepostet": "20.12.",
+            "link": "https://www.instagram.com/reel/DhLcHIfN6Nt/",
+            "reichweite": null,
+            "shares": null,
+            "saved": null
+          },
+          {
+            "id": "w10_07_allesfueralle",
+            "likes": 0,
+            "kommentare": 0,
+            "gepostet": "21.12.",
+            "link": "https://www.instagram.com/p/DhOA8C8jCs9/",
+            "reichweite": null,
+            "shares": null,
+            "saved": null
+          },
+          {
+            "id": "w11_01_reel_gratin",
+            "likes": 0,
+            "kommentare": 0,
+            "gepostet": "22.12.",
+            "link": "https://www.instagram.com/reel/DhQluRazFnu/",
+            "reichweite": null,
+            "shares": null,
+            "saved": null
+          },
+          {
+            "id": "w11_02_marathon",
+            "likes": 0,
+            "kommentare": 0,
+            "gepostet": "23.12.",
+            "link": "https://www.instagram.com/p/DhTKiC6jYk3/",
+            "reichweite": null,
+            "shares": null,
+            "saved": null
+          },
+          {
+            "id": "w11_03_reel_dirauch",
+            "likes": 0,
+            "kommentare": 0,
+            "gepostet": "24.12.",
+            "link": "https://www.instagram.com/reel/DhVvUrIBxmy/",
+            "reichweite": null,
+            "shares": null,
+            "saved": null
+          },
+          {
+            "id": "w11_04_wiederfuenfzehn",
+            "likes": 0,
+            "kommentare": 0,
+            "gepostet": "25.12.",
+            "link": "https://www.instagram.com/p/DhYUIH9nsIJ/",
+            "reichweite": null,
+            "shares": null,
+            "saved": null
+          },
+          {
+            "id": "w11_05_reel_noednoetig",
+            "likes": 0,
+            "kommentare": 0,
+            "gepostet": "26.12.",
+            "link": "https://www.instagram.com/reel/Dha44UJBAdo/",
+            "reichweite": null,
+            "shares": null,
+            "saved": null
+          }
+        ],
+        "reichweite_shares_saved_watchtime": "NICHT abrufbar – erneut «(#10) Application does not have permission for this action» (5. Woche in Folge). Kennzahl Weiterleitungen/Reichweite nicht messbar.",
+        "beste": [
+          {
+            "thema": "keiner – alle 0 Likes; bisher bester bleibt Selbstsabotage-Sätze (w8_07)",
+            "link": "https://www.instagram.com/p/DgnZBhHjPTf/"
+          }
+        ],
+        "test_vorwoche": "Mundart-Hook (A) vs. Hochdeutsch-Hook mit Suchwort (B): beide 0 Likes, 0 Kommentare → kein Gewinner. Hochdeutsch-Hook mit Suchwort bleibt Standard (besser für die Suche), Mundart nur im Inhalt.",
+        "test_diese_woche": "A = Reel endet mit Frage «1 oder 2?» zum Kommentieren (w12_01, w12_04) vs. B = Reel nur mit Pointe, ohne Aufruf (w12_03, w12_06). Bewusst an Kommentaren messbar, weil Insights fehlen.",
+        "probe_reels": "Laut Recherche Woche 9: nur über Buffer möglich (trial-Feld), Buffer-Schlüssel weiter ungültig (HTTP 401, Lauf 27.12. 15:52 UTC). w12_01 und w12_03 mit trial:true. Wirksam nur, wenn Sandro ein Reel in der App als Probe teilt.",
+        "payhip": "Workbook «Raus aus der Selbstsabotage – 30-Tage-Workbook» (CHF 14) sichtbar → Hinweis in w12_05 (01.01.).",
+        "buffer_problem": "Buffer-Schlüssel seit 29.11. ungültig (HTTP 401) – unverändert.",
+        "selbstkritik": "Falsch war: Seit 4 Wochen 0 Likes auf allen 30+ Beiträgen – das Problem ist nicht das Thema der Woche, sondern dass die Beiträge fast niemandem gezeigt werden (6 Follower, keine Probe-Reels, keine Statistik). Weitere Text-Varianten von mir ändern daran wenig. Ich ändere: Test auf etwas Messbares umgestellt (Kommentare statt unsichtbarer Weiterleitungen), Themen genau auf Silvester/Neujahr/ersten Arbeitstag gelegt. Ehrlich: Der grösste Hebel liegt bei Sandro (1 Reel von Hand als Probe-Reel teilen, Buffer-Schlüssel erneuern)."
+      },
+      "tiktok": {
+        "status": "pausiert (Sicherheitsstopp seit 05.11., Konto pinsel89 unklar)"
+      }
+    }
+  ]
 }
